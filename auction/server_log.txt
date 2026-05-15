@@ -1,0 +1,3841 @@
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[18:22:53] filterscripts = ""  (string)
+[18:22:53] 
+[18:22:53] Server Plugins
+[18:22:53] --------------
+[18:22:53]  Loading plugin: streamer.dll
+[18:22:53] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[18:22:53]   Loaded.
+[18:22:53]  Loaded 1 plugins.
+
+[18:22:53] I couldn't load any gamemode scripts. Please verify your server.cfg
+[18:22:53] It needs a gamemode0 line at the very least.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[18:22:59] filterscripts = ""  (string)
+[18:22:59] 
+[18:22:59] Server Plugins
+[18:22:59] --------------
+[18:22:59]  Loading plugin: streamer.dll
+[18:22:59] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[18:22:59]   Loaded.
+[18:22:59]  Loaded 1 plugins.
+
+[18:22:59] I couldn't load any gamemode scripts. Please verify your server.cfg
+[18:22:59] It needs a gamemode0 line at the very least.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[21:40:19] filterscripts = ""  (string)
+[21:40:19] 
+[21:40:19] Server Plugins
+[21:40:19] --------------
+[21:40:19]  Loading plugin: streamer.dll
+[21:40:19] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[21:40:19]   Loaded.
+[21:40:19]  Loading plugin: mysql.dll
+[21:40:19]  >> plugin.mysql: R41-4 successfully loaded.
+[21:40:19]   Loaded.
+[21:40:19]  Loaded 2 plugins.
+
+[21:40:19] 
+[21:40:19] Filterscripts
+[21:40:19] ---------------
+[21:40:19]   Loaded 0 filterscripts.
+
+[21:40:19] MySQL успешно подключён!
+[21:40:19] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[21:42:37] filterscripts = ""  (string)
+[21:42:37] 
+[21:42:37] Server Plugins
+[21:42:37] --------------
+[21:42:37]  Loading plugin: streamer.dll
+[21:42:37] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[21:42:37]   Loaded.
+[21:42:37]  Loading plugin: mysql.dll
+[21:42:37]  >> plugin.mysql: R41-4 successfully loaded.
+[21:42:37]   Loaded.
+[21:42:37]  Loaded 2 plugins.
+
+[21:42:37] 
+[21:42:37] Filterscripts
+[21:42:37] ---------------
+[21:42:37]   Loaded 0 filterscripts.
+
+[21:42:37] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[21:43:08] filterscripts = ""  (string)
+[21:43:08] 
+[21:43:08] Server Plugins
+[21:43:08] --------------
+[21:43:08]  Loading plugin: streamer.dll
+[21:43:08] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[21:43:08]   Loaded.
+[21:43:08]  Loading plugin: mysql.dll
+[21:43:08]  >> plugin.mysql: R41-4 successfully loaded.
+[21:43:08]   Loaded.
+[21:43:08]  Loaded 2 plugins.
+
+[21:43:08] 
+[21:43:08] Filterscripts
+[21:43:08] ---------------
+[21:43:08]   Loaded 0 filterscripts.
+
+[21:43:08] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[21:44:05] filterscripts = ""  (string)
+[21:44:05] 
+[21:44:05] Server Plugins
+[21:44:05] --------------
+[21:44:05]  Loading plugin: streamer.dll
+[21:44:05] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[21:44:05]   Loaded.
+[21:44:05]  Loading plugin: mysql.dll
+[21:44:05]  >> plugin.mysql: R41-4 successfully loaded.
+[21:44:05]   Loaded.
+[21:44:05]  Loaded 2 plugins.
+
+[21:44:05] 
+[21:44:05] Filterscripts
+[21:44:05] ---------------
+[21:44:05]   Loaded 0 filterscripts.
+
+[21:44:05] MySQL successful!
+[21:44:05] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[21:48:10] filterscripts = ""  (string)
+[21:48:10] 
+[21:48:10] Server Plugins
+[21:48:10] --------------
+[21:48:10]  Loading plugin: streamer.dll
+[21:48:10] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[21:48:10]   Loaded.
+[21:48:10]  Loading plugin: mysql.dll
+[21:48:10]  >> plugin.mysql: R41-4 successfully loaded.
+[21:48:10]   Loaded.
+[21:48:10]  Loaded 2 plugins.
+
+[21:48:10] 
+[21:48:10] Filterscripts
+[21:48:10] ---------------
+[21:48:10]   Loaded 0 filterscripts.
+
+[21:48:10] Hello world!
+[21:48:10] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[14:46:57] filterscripts = ""  (string)
+[14:46:57] 
+[14:46:57] Server Plugins
+[14:46:57] --------------
+[14:46:57]  Loading plugin: streamer.dll
+[14:46:57] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[14:46:57]   Loaded.
+[14:46:57]  Loading plugin: mysql.dll
+[14:46:57]  >> plugin.mysql: R41-4 successfully loaded.
+[14:46:57]   Loaded.
+[14:46:57]  Loaded 2 plugins.
+
+[14:46:57] 
+[14:46:57] Filterscripts
+[14:46:57] ---------------
+[14:46:57]   Loaded 0 filterscripts.
+
+[14:46:57] Ошибка подключения к MySQL!
+[14:46:57] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[14:48:30] filterscripts = ""  (string)
+[14:48:30] 
+[14:48:30] Server Plugins
+[14:48:30] --------------
+[14:48:30]  Loading plugin: streamer.dll
+[14:48:30] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[14:48:30]   Loaded.
+[14:48:30]  Loading plugin: mysql.dll
+[14:48:30]  >> plugin.mysql: R41-4 successfully loaded.
+[14:48:30]   Loaded.
+[14:48:30]  Loaded 2 plugins.
+
+[14:48:30] 
+[14:48:30] Filterscripts
+[14:48:30] ---------------
+[14:48:30]   Loaded 0 filterscripts.
+
+[14:48:30] MySQL ERROR!
+[14:48:30] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[14:58:33] filterscripts = ""  (string)
+[14:58:33] 
+[14:58:33] Server Plugins
+[14:58:33] --------------
+[14:58:33]  Loading plugin: streamer.dll
+[14:58:33] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[14:58:33]   Loaded.
+[14:58:33]  Loading plugin: mysql.dll
+[14:58:33]  >> plugin.mysql: R41-4 successfully loaded.
+[14:58:33]   Loaded.
+[14:58:33]  Loaded 2 plugins.
+
+[14:58:33] 
+[14:58:33] Filterscripts
+[14:58:33] ---------------
+[14:58:33]   Loaded 0 filterscripts.
+
+[14:58:33] MySQL ERROR!
+[14:58:33] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[14:59:19] filterscripts = ""  (string)
+[14:59:19] 
+[14:59:19] Server Plugins
+[14:59:19] --------------
+[14:59:19]  Loading plugin: streamer.dll
+[14:59:19] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[14:59:19]   Loaded.
+[14:59:19]  Loading plugin: mysql.dll
+[14:59:19]  >> plugin.mysql: R41-4 successfully loaded.
+[14:59:19]   Loaded.
+[14:59:19]  Loaded 2 plugins.
+
+[14:59:19] 
+[14:59:19] Filterscripts
+[14:59:19] ---------------
+[14:59:19]   Loaded 0 filterscripts.
+
+[14:59:19] MySQL ERROR!
+[14:59:19] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[14:59:25] filterscripts = ""  (string)
+[14:59:25] 
+[14:59:25] Server Plugins
+[14:59:25] --------------
+[14:59:25]  Loading plugin: streamer.dll
+[14:59:25] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[14:59:25]   Loaded.
+[14:59:25]  Loading plugin: mysql.dll
+[14:59:25]  >> plugin.mysql: R41-4 successfully loaded.
+[14:59:25]   Loaded.
+[14:59:25]  Loaded 2 plugins.
+
+[14:59:25] 
+[14:59:25] Filterscripts
+[14:59:25] ---------------
+[14:59:25]   Loaded 0 filterscripts.
+
+[14:59:25] MySQL ERROR!
+[14:59:25] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[14:59:42] filterscripts = ""  (string)
+[14:59:42] 
+[14:59:42] Server Plugins
+[14:59:42] --------------
+[14:59:42]  Loading plugin: streamer.dll
+[14:59:42] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[14:59:42]   Loaded.
+[14:59:42]  Loading plugin: mysql.dll
+[14:59:42]  >> plugin.mysql: R41-4 successfully loaded.
+[14:59:42]   Loaded.
+[14:59:42]  Loaded 2 plugins.
+
+[14:59:42] 
+[14:59:42] Filterscripts
+[14:59:42] ---------------
+[14:59:42]   Loaded 0 filterscripts.
+
+[14:59:42] MySQL ERROR!
+[14:59:42] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[15:02:04] filterscripts = ""  (string)
+[15:02:04] 
+[15:02:04] Server Plugins
+[15:02:04] --------------
+[15:02:04]  Loading plugin: streamer.dll
+[15:02:04] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[15:02:04]   Loaded.
+[15:02:04]  Loading plugin: mysql.dll
+[15:02:04]  >> plugin.mysql: R41-4 successfully loaded.
+[15:02:04]   Loaded.
+[15:02:04]  Loaded 2 plugins.
+
+[15:02:04] 
+[15:02:04] Filterscripts
+[15:02:04] ---------------
+[15:02:04]   Loaded 0 filterscripts.
+
+[15:02:04] MySQL ERROR!
+[15:02:04] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[15:05:17] filterscripts = ""  (string)
+[15:05:17] 
+[15:05:17] Server Plugins
+[15:05:17] --------------
+[15:05:17]  Loading plugin: streamer.dll
+[15:05:17] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[15:05:17]   Loaded.
+[15:05:17]  Loading plugin: mysql.dll
+[15:05:17]  >> plugin.mysql: R41-4 successfully loaded.
+[15:05:17]   Loaded.
+[15:05:17]  Loaded 2 plugins.
+
+[15:05:17] 
+[15:05:17] Filterscripts
+[15:05:17] ---------------
+[15:05:17]   Loaded 0 filterscripts.
+
+[15:05:17] MySQL ERROR!
+[15:05:17] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[15:05:23] filterscripts = ""  (string)
+[15:05:23] 
+[15:05:23] Server Plugins
+[15:05:23] --------------
+[15:05:23]  Loading plugin: streamer.dll
+[15:05:23] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[15:05:23]   Loaded.
+[15:05:23]  Loading plugin: mysql.dll
+[15:05:23]  >> plugin.mysql: R41-4 successfully loaded.
+[15:05:23]   Loaded.
+[15:05:23]  Loaded 2 plugins.
+
+[15:05:23] 
+[15:05:23] Filterscripts
+[15:05:23] ---------------
+[15:05:23]   Loaded 0 filterscripts.
+
+[15:05:23] MySQL ERROR!
+[15:05:23] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[15:06:13] filterscripts = ""  (string)
+[15:06:13] 
+[15:06:13] Server Plugins
+[15:06:13] --------------
+[15:06:13]  Loading plugin: streamer.dll
+[15:06:13] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[15:06:13]   Loaded.
+[15:06:13]  Loading plugin: mysql.dll
+[15:06:13]  >> plugin.mysql: R41-4 successfully loaded.
+[15:06:13]   Loaded.
+[15:06:13]  Loaded 2 plugins.
+
+[15:06:13] 
+[15:06:13] Filterscripts
+[15:06:13] ---------------
+[15:06:13]   Loaded 0 filterscripts.
+
+[15:06:13] MySQL ERROR!
+[15:06:13] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[15:06:20] filterscripts = ""  (string)
+[15:06:20] 
+[15:06:20] Server Plugins
+[15:06:20] --------------
+[15:06:20]  Loading plugin: streamer.dll
+[15:06:20] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[15:06:20]   Loaded.
+[15:06:20]  Loading plugin: mysql.dll
+[15:06:20]  >> plugin.mysql: R41-4 successfully loaded.
+[15:06:20]   Loaded.
+[15:06:20]  Loaded 2 plugins.
+
+[15:06:20] 
+[15:06:20] Filterscripts
+[15:06:20] ---------------
+[15:06:20]   Loaded 0 filterscripts.
+
+[15:06:20] MySQL ERROR!
+[15:06:20] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[15:24:19] filterscripts = ""  (string)
+[15:24:19] 
+[15:24:19] Server Plugins
+[15:24:19] --------------
+[15:24:19]  Loading plugin: streamer.dll
+[15:24:19] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[15:24:19]   Loaded.
+[15:24:19]  Loading plugin: mysql.dll
+[15:24:19]  >> plugin.mysql: R41-4 successfully loaded.
+[15:24:19]   Loaded.
+[15:24:19]  Loaded 2 plugins.
+
+[15:24:19] 
+[15:24:19] Filterscripts
+[15:24:19] ---------------
+[15:24:19]   Loaded 0 filterscripts.
+
+[15:24:19] MySQL ERROR!
+[15:24:19] Number of vehicle models: 0
+[15:30:44] [connection] 192.168.127.1:64355 requests connection cookie.
+[15:30:45] [connection] incoming connection: 192.168.127.1:64355 id: 0
+[15:30:46] [join] awsd has joined the server (0:192.168.127.1)
+[15:34:19] [part] awsd has left the server (0:1)
+[15:35:27] [connection] 192.168.127.1:62877 requests connection cookie.
+[15:35:28] [connection] incoming connection: 192.168.127.1:62877 id: 0
+[15:35:28] [join] awsd has joined the server (0:192.168.127.1)
+[15:35:54] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[15:40:35] filterscripts = ""  (string)
+[15:40:35] 
+[15:40:35] Server Plugins
+[15:40:35] --------------
+[15:40:35]  Loading plugin: streamer.dll
+[15:40:35] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[15:40:35]   Loaded.
+[15:40:35]  Loading plugin: mysql.dll
+[15:40:35]  >> plugin.mysql: R41-4 successfully loaded.
+[15:40:35]   Loaded.
+[15:40:35]  Loaded 2 plugins.
+
+[15:40:35] 
+[15:40:35] Filterscripts
+[15:40:35] ---------------
+[15:40:35]   Loaded 0 filterscripts.
+
+[15:40:35] MySQL ERROR!
+[15:40:35] Number of vehicle models: 0
+[15:41:11] [connection] 192.168.127.1:51566 requests connection cookie.
+[15:41:12] [connection] incoming connection: 192.168.127.1:51566 id: 0
+[15:41:12] [join] awsd has joined the server (0:192.168.127.1)
+[15:41:12] OnPlayerConnect=0
+[15:42:26] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[15:48:39] filterscripts = ""  (string)
+[15:48:39] 
+[15:48:39] Server Plugins
+[15:48:39] --------------
+[15:48:39]  Loading plugin: streamer.dll
+[15:48:39] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[15:48:39]   Loaded.
+[15:48:39]  Loading plugin: mysql.dll
+[15:48:39]  >> plugin.mysql: R41-4 successfully loaded.
+[15:48:39]   Loaded.
+[15:48:39]  Loaded 2 plugins.
+
+[15:48:39] 
+[15:48:39] Filterscripts
+[15:48:39] ---------------
+[15:48:39]   Loaded 0 filterscripts.
+
+[15:48:39] MySQL ERROR!
+[15:48:39] Number of vehicle models: 0
+[15:49:26] [connection] 192.168.127.1:58597 requests connection cookie.
+[15:49:27] [connection] incoming connection: 192.168.127.1:58597 id: 0
+[15:49:27] [join] awsd has joined the server (0:192.168.127.1)
+[15:49:27] OnPlayerConnect=0
+[15:50:17] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[15:55:23] filterscripts = ""  (string)
+[15:55:23] 
+[15:55:23] Server Plugins
+[15:55:23] --------------
+[15:55:23]  Loading plugin: streamer.dll
+[15:55:23] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[15:55:23]   Loaded.
+[15:55:23]  Loading plugin: mysql.dll
+[15:55:23]  >> plugin.mysql: R41-4 successfully loaded.
+[15:55:23]   Loaded.
+[15:55:23]  Loaded 2 plugins.
+
+[15:55:23] 
+[15:55:23] Filterscripts
+[15:55:23] ---------------
+[15:55:23]   Loaded 0 filterscripts.
+
+[15:55:23] MySQL successful!
+[15:55:23] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[17:50:55] filterscripts = ""  (string)
+[17:50:55] 
+[17:50:55] Server Plugins
+[17:50:55] --------------
+[17:50:55]  Loading plugin: streamer.dll
+[17:50:55] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[17:50:55]   Loaded.
+[17:50:55]  Loading plugin: mysql.dll
+[17:50:55]  >> plugin.mysql: R41-4 successfully loaded.
+[17:50:55]   Loaded.
+[17:50:55]  Loaded 2 plugins.
+
+[17:50:55] 
+[17:50:55] Filterscripts
+[17:50:55] ---------------
+[17:50:55]   Loaded 0 filterscripts.
+
+[17:50:55] MySQL successful!
+[17:50:55] Script[gamemodes/auction.amx]: Run time error 20: "Invalid index parameter (bad entry point)"
+[17:50:55] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[17:51:12] filterscripts = ""  (string)
+[17:51:12] 
+[17:51:12] Server Plugins
+[17:51:12] --------------
+[17:51:12]  Loading plugin: streamer.dll
+[17:51:12] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[17:51:12]   Loaded.
+[17:51:12]  Loading plugin: mysql.dll
+[17:51:12]  >> plugin.mysql: R41-4 successfully loaded.
+[17:51:12]   Loaded.
+[17:51:12]  Loaded 2 plugins.
+
+[17:51:12] 
+[17:51:12] Filterscripts
+[17:51:12] ---------------
+[17:51:12]   Loaded 0 filterscripts.
+
+[17:51:12] MySQL successful!
+[17:51:12] Number of vehicle models: 0
+[17:51:50] [connection] 192.168.127.1:62791 requests connection cookie.
+[17:51:51] [connection] incoming connection: 192.168.127.1:62791 id: 0
+[17:51:51] [join] awsd has joined the server (0:192.168.127.1)
+[17:51:51] OnPlayerConnect=0
+[17:52:04] [part] awsd has left the server (0:1)
+[17:52:31] [connection] 192.168.127.1:62563 requests connection cookie.
+[17:52:32] [connection] incoming connection: 192.168.127.1:62563 id: 0
+[17:52:33] [join] awsd has joined the server (0:192.168.127.1)
+[17:52:33] OnPlayerConnect=0
+[17:52:57] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[17:56:41] filterscripts = ""  (string)
+[17:56:41] 
+[17:56:41] Server Plugins
+[17:56:41] --------------
+[17:56:41]  Loading plugin: streamer.dll
+[17:56:41] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[17:56:41]   Loaded.
+[17:56:41]  Loading plugin: mysql.dll
+[17:56:41]  >> plugin.mysql: R41-4 successfully loaded.
+[17:56:41]   Loaded.
+[17:56:41]  Loaded 2 plugins.
+
+[17:56:41] 
+[17:56:41] Filterscripts
+[17:56:41] ---------------
+[17:56:41]   Loaded 0 filterscripts.
+
+[17:56:41] MySQL successful!
+[17:56:41] Number of vehicle models: 0
+[17:57:03] [connection] 192.168.127.1:56376 requests connection cookie.
+[17:57:04] [connection] incoming connection: 192.168.127.1:56376 id: 0
+[17:57:04] [join] awsd has joined the server (0:192.168.127.1)
+[17:57:04] OnPlayerConnect=0
+[17:57:26] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[17:59:51] filterscripts = ""  (string)
+[17:59:51] 
+[17:59:51] Server Plugins
+[17:59:51] --------------
+[17:59:51]  Loading plugin: streamer.dll
+[17:59:51] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[17:59:51]   Loaded.
+[17:59:51]  Loading plugin: mysql.dll
+[17:59:51]  >> plugin.mysql: R41-4 successfully loaded.
+[17:59:51]   Loaded.
+[17:59:51]  Loaded 2 plugins.
+
+[17:59:51] 
+[17:59:51] Filterscripts
+[17:59:51] ---------------
+[17:59:51]   Loaded 0 filterscripts.
+
+[17:59:51] MySQL successful!
+[17:59:51] Number of vehicle models: 0
+[18:00:16] [connection] 192.168.127.1:65158 requests connection cookie.
+[18:00:17] [connection] incoming connection: 192.168.127.1:65158 id: 0
+[18:00:18] [join] awsd has joined the server (0:192.168.127.1)
+[18:00:18] OnPlayerConnect=0
+[18:00:34] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[18:04:32] filterscripts = ""  (string)
+[18:04:32] 
+[18:04:32] Server Plugins
+[18:04:32] --------------
+[18:04:32]  Loading plugin: streamer.dll
+[18:04:32] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[18:04:32]   Loaded.
+[18:04:32]  Loading plugin: mysql.dll
+[18:04:32]  >> plugin.mysql: R41-4 successfully loaded.
+[18:04:32]   Loaded.
+[18:04:32]  Loaded 2 plugins.
+
+[18:04:32] 
+[18:04:32] Filterscripts
+[18:04:32] ---------------
+[18:04:32]   Loaded 0 filterscripts.
+
+[18:04:32] MySQL successful!
+[18:04:32] Number of vehicle models: 0
+[18:04:56] [connection] 192.168.127.1:52661 requests connection cookie.
+[18:04:57] [connection] incoming connection: 192.168.127.1:52661 id: 0
+[18:04:58] [join] awsd has joined the server (0:192.168.127.1)
+[18:04:58] OnPlayerConnect=0
+[18:05:09] OnPlayerDisconnect id=0, reason=1
+[18:05:09] [part] awsd has left the server (0:1)
+[18:05:39] [connection] 192.168.127.1:52170 requests connection cookie.
+[18:05:40] [connection] incoming connection: 192.168.127.1:52170 id: 0
+[18:05:40] [join] awsd has joined the server (0:192.168.127.1)
+[18:05:40] OnPlayerConnect=0
+[18:06:00] OnPlayerDisconnect id=0, reason=1
+[18:06:00] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[18:08:26] filterscripts = ""  (string)
+[18:08:26] 
+[18:08:26] Server Plugins
+[18:08:26] --------------
+[18:08:26]  Loading plugin: streamer.dll
+[18:08:26] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[18:08:26]   Loaded.
+[18:08:26]  Loading plugin: mysql.dll
+[18:08:26]  >> plugin.mysql: R41-4 successfully loaded.
+[18:08:26]   Loaded.
+[18:08:26]  Loaded 2 plugins.
+
+[18:08:26] 
+[18:08:26] Filterscripts
+[18:08:26] ---------------
+[18:08:26]   Loaded 0 filterscripts.
+
+[18:08:26] MySQL successful!
+[18:08:26] Number of vehicle models: 0
+[18:08:48] [connection] 192.168.127.1:52220 requests connection cookie.
+[18:08:49] [connection] incoming connection: 192.168.127.1:52220 id: 0
+[18:08:49] [join] awsd has joined the server (0:192.168.127.1)
+[18:08:49] OnPlayerConnect=0
+[18:09:04] OnPlayerDisconnect id=0, reason=1
+[18:09:04] TrySavePlayerData. id=0
+[18:09:04] PlayerDataSaved. id=0
+[18:09:04] [part] awsd has left the server (0:1)
+[18:11:13] [connection] 192.168.127.1:57784 requests connection cookie.
+[18:11:14] [connection] incoming connection: 192.168.127.1:57784 id: 0
+[18:11:14] [join] awsd has joined the server (0:192.168.127.1)
+[18:11:14] OnPlayerConnect=0
+[18:11:23] OnPlayerDisconnect id=0, reason=1
+[18:11:23] TrySavePlayerData. id=0
+[18:11:23] PlayerDataSaved. id=0
+[18:11:23] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[18:15:46] filterscripts = ""  (string)
+[18:15:46] 
+[18:15:46] Server Plugins
+[18:15:46] --------------
+[18:15:46]  Loading plugin: streamer.dll
+[18:15:46] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[18:15:46]   Loaded.
+[18:15:46]  Loading plugin: mysql.dll
+[18:15:46]  >> plugin.mysql: R41-4 successfully loaded.
+[18:15:46]   Loaded.
+[18:15:46]  Loaded 2 plugins.
+
+[18:15:46] 
+[18:15:46] Filterscripts
+[18:15:46] ---------------
+[18:15:46]   Loaded 0 filterscripts.
+
+[18:15:46] MySQL successful!
+[18:15:46] Number of vehicle models: 0
+[18:16:05] [connection] 192.168.127.1:60318 requests connection cookie.
+[18:16:06] [connection] incoming connection: 192.168.127.1:60318 id: 0
+[18:16:07] [join] awsd has joined the server (0:192.168.127.1)
+[18:16:56] OnPlayerDisconnect id=0, reason=1
+[18:16:56] TrySavePlayerData. id=0
+[18:16:56] PlayerDataSaved. id=0
+[18:16:56] [part] awsd has left the server (0:1)
+[18:20:39] [connection] 192.168.127.1:60536 requests connection cookie.
+[18:20:40] [connection] incoming connection: 192.168.127.1:60536 id: 0
+[18:20:41] [join] awsd has joined the server (0:192.168.127.1)
+[18:21:04] OnPlayerDisconnect id=0, reason=1
+[18:21:04] TrySavePlayerData. id=0
+[18:21:04] PlayerDataSaved. id=0
+[18:21:04] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[18:25:14] filterscripts = ""  (string)
+[18:25:14] 
+[18:25:14] Server Plugins
+[18:25:14] --------------
+[18:25:14]  Loading plugin: streamer.dll
+[18:25:14] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[18:25:14]   Loaded.
+[18:25:14]  Loading plugin: mysql.dll
+[18:25:14]  >> plugin.mysql: R41-4 successfully loaded.
+[18:25:14]   Loaded.
+[18:25:14]  Loaded 2 plugins.
+
+[18:25:14] 
+[18:25:14] Filterscripts
+[18:25:14] ---------------
+[18:25:14]   Loaded 0 filterscripts.
+
+[18:25:14] MySQL successful!
+[18:25:14] Number of vehicle models: 0
+[18:25:17] [connection] 192.168.127.1:61982 requests connection cookie.
+[18:25:18] [connection] incoming connection: 192.168.127.1:61982 id: 0
+[18:25:18] [join] awsd has joined the server (0:192.168.127.1)
+[18:26:05] OnPlayerDisconnect id=0, reason=1
+[18:26:05] TrySavePlayerData. id=0
+[18:26:05] PlayerDataSaved. id=0
+[18:26:05] [part] awsd has left the server (0:1)
+[18:28:43] [connection] 192.168.127.1:53336 requests connection cookie.
+[18:28:44] [connection] incoming connection: 192.168.127.1:53336 id: 0
+[18:28:44] [join] awsd has joined the server (0:192.168.127.1)
+[18:30:10] OnPlayerDisconnect id=0, reason=1
+[18:30:10] TrySavePlayerData. id=0
+[18:30:10] PlayerDataSaved. id=0
+[18:30:10] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[18:32:21] filterscripts = ""  (string)
+[18:32:21] 
+[18:32:21] Server Plugins
+[18:32:21] --------------
+[18:32:21]  Loading plugin: streamer.dll
+[18:32:21] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[18:32:21]   Loaded.
+[18:32:21]  Loading plugin: mysql.dll
+[18:32:21]  >> plugin.mysql: R41-4 successfully loaded.
+[18:32:21]   Loaded.
+[18:32:21]  Loaded 2 plugins.
+
+[18:32:21] 
+[18:32:21] Filterscripts
+[18:32:21] ---------------
+[18:32:21]   Loaded 0 filterscripts.
+
+[18:32:21] MySQL successful!
+[18:32:21] Number of vehicle models: 0
+[18:32:26] [connection] 192.168.127.1:55381 requests connection cookie.
+[18:32:27] [connection] incoming connection: 192.168.127.1:55381 id: 0
+[18:32:27] [join] awsd has joined the server (0:192.168.127.1)
+[18:32:40] OnPlayerDisconnect id=0, reason=1
+[18:32:40] TrySavePlayerData. id=0
+[18:32:40] PlayerDataSaved. id=0
+[18:32:40] [part] awsd has left the server (0:1)
+[18:35:32] [connection] 192.168.127.1:56521 requests connection cookie.
+[18:35:33] [connection] incoming connection: 192.168.127.1:56521 id: 0
+[18:35:34] [join] awsd has joined the server (0:192.168.127.1)
+[18:36:11] OnPlayerDisconnect id=0, reason=1
+[18:36:11] TrySavePlayerData. id=0
+[18:36:11] PlayerDataSaved. id=0
+[18:36:11] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[18:48:41] filterscripts = ""  (string)
+[18:48:41] 
+[18:48:41] Server Plugins
+[18:48:41] --------------
+[18:48:41]  Loading plugin: streamer.dll
+[18:48:41] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[18:48:41]   Loaded.
+[18:48:41]  Loading plugin: mysql.dll
+[18:48:41]  >> plugin.mysql: R41-4 successfully loaded.
+[18:48:41]   Loaded.
+[18:48:41]  Loaded 2 plugins.
+
+[18:48:41] 
+[18:48:41] Filterscripts
+[18:48:41] ---------------
+[18:48:41]   Loaded 0 filterscripts.
+
+[18:48:41] MySQL: Успешное подключение!
+[18:48:41] Number of vehicle models: 0
+[18:48:41] [Auction System] Успешно загружено 5 контейнеров
+[18:49:20] [connection] 192.168.127.1:50561 requests connection cookie.
+[18:49:21] [connection] incoming connection: 192.168.127.1:50561 id: 0
+[18:49:21] [join] awsd has joined the server (0:192.168.127.1)
+[18:50:07] [part] awsd has left the server (0:1)
+[18:51:13] [connection] 192.168.127.1:50629 requests connection cookie.
+[18:51:14] [connection] incoming connection: 192.168.127.1:50629 id: 0
+[18:51:14] [join] awsd has joined the server (0:192.168.127.1)
+[18:51:30] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[18:55:58] filterscripts = ""  (string)
+[18:55:58] 
+[18:55:58] Server Plugins
+[18:55:58] --------------
+[18:55:58]  Loading plugin: streamer.dll
+[18:55:58] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[18:55:58]   Loaded.
+[18:55:58]  Loading plugin: mysql.dll
+[18:55:58]  >> plugin.mysql: R41-4 successfully loaded.
+[18:55:58]   Loaded.
+[18:55:58]  Loaded 2 plugins.
+
+[18:55:58] 
+[18:55:58] Filterscripts
+[18:55:58] ---------------
+[18:55:58]   Loaded 0 filterscripts.
+
+[18:55:58] MySQL successful!
+[18:55:58] Number of vehicle models: 0
+[18:55:58] [Auction] Загружено 5 контейнеров
+[18:56:23] [connection] 192.168.127.1:57032 requests connection cookie.
+[18:56:24] [connection] incoming connection: 192.168.127.1:57032 id: 0
+[18:56:24] [join] awsd has joined the server (0:192.168.127.1)
+[18:57:10] [part] awsd has left the server (0:1)
+[18:57:39] [connection] 192.168.127.1:51244 requests connection cookie.
+[18:57:40] [connection] incoming connection: 192.168.127.1:51244 id: 0
+[18:57:40] [join] awsd has joined the server (0:192.168.127.1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:00:13] filterscripts = ""  (string)
+[19:00:13] 
+[19:00:13] Server Plugins
+[19:00:13] --------------
+[19:00:13]  Loading plugin: streamer.dll
+[19:00:13] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:00:13]   Loaded.
+[19:00:13]  Loading plugin: mysql.dll
+[19:00:13]  >> plugin.mysql: R41-4 successfully loaded.
+[19:00:13]   Loaded.
+[19:00:13]  Loaded 2 plugins.
+
+[19:00:13] 
+[19:00:13] Filterscripts
+[19:00:13] ---------------
+[19:00:13]   Loaded 0 filterscripts.
+
+[19:00:13] MySQL successful!
+[19:00:13] Number of vehicle models: 0
+[19:00:13] [Auction] Загружено 5 контейнеров
+[19:01:24] [connection] 192.168.127.1:52904 requests connection cookie.
+[19:01:25] [connection] incoming connection: 192.168.127.1:52904 id: 0
+[19:01:25] [join] awsd has joined the server (0:192.168.127.1)
+[19:01:47] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:01:59] filterscripts = ""  (string)
+[19:01:59] 
+[19:01:59] Server Plugins
+[19:01:59] --------------
+[19:01:59]  Loading plugin: streamer.dll
+[19:01:59] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:01:59]   Loaded.
+[19:01:59]  Loading plugin: mysql.dll
+[19:01:59]  >> plugin.mysql: R41-4 successfully loaded.
+[19:01:59]   Loaded.
+[19:01:59]  Loaded 2 plugins.
+
+[19:01:59] 
+[19:01:59] Filterscripts
+[19:01:59] ---------------
+[19:01:59]   Loaded 0 filterscripts.
+
+[19:01:59] MySQL successful!
+[19:01:59] Number of vehicle models: 0
+[19:01:59] [Auction] Загружено 5 контейнеров
+[19:02:24] [connection] 192.168.127.1:58420 requests connection cookie.
+[19:02:25] [connection] incoming connection: 192.168.127.1:58420 id: 0
+[19:02:25] [join] awsd has joined the server (0:192.168.127.1)
+[19:02:35] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:10:17] filterscripts = ""  (string)
+[19:10:17] 
+[19:10:17] Server Plugins
+[19:10:17] --------------
+[19:10:17]  Loading plugin: streamer.dll
+[19:10:17] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:10:17]   Loaded.
+[19:10:17]  Loading plugin: mysql.dll
+[19:10:17]  >> plugin.mysql: R41-4 successfully loaded.
+[19:10:17]   Loaded.
+[19:10:17]  Loaded 2 plugins.
+
+[19:10:17] 
+[19:10:17] Filterscripts
+[19:10:17] ---------------
+[19:10:17]   Loaded 0 filterscripts.
+
+[19:10:17] MySQL Connection Successful!
+[19:10:17] Number of vehicle models: 0
+[19:10:17] [Auction] Loaded 5 containers
+[19:10:49] [connection] 192.168.127.1:49327 requests connection cookie.
+[19:10:50] [connection] incoming connection: 192.168.127.1:49327 id: 0
+[19:10:51] [join] awsd has joined the server (0:192.168.127.1)
+[19:11:18] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:13:56] filterscripts = ""  (string)
+[19:13:56] 
+[19:13:56] Server Plugins
+[19:13:56] --------------
+[19:13:56]  Loading plugin: streamer.dll
+[19:13:56] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:13:56]   Loaded.
+[19:13:56]  Loading plugin: mysql.dll
+[19:13:56]  >> plugin.mysql: R41-4 successfully loaded.
+[19:13:56]   Loaded.
+[19:13:56]  Loaded 2 plugins.
+
+[19:13:56] 
+[19:13:56] Filterscripts
+[19:13:56] ---------------
+[19:13:56]   Loaded 0 filterscripts.
+
+[19:13:56] MySQL Connection Successful!
+[19:13:56] Number of vehicle models: 0
+[19:13:56] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:19:19] filterscripts = ""  (string)
+[19:19:19] 
+[19:19:19] Server Plugins
+[19:19:19] --------------
+[19:19:19]  Loading plugin: streamer.dll
+[19:19:19] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:19:19]   Loaded.
+[19:19:19]  Loading plugin: mysql.dll
+[19:19:19]  >> plugin.mysql: R41-4 successfully loaded.
+[19:19:19]   Loaded.
+[19:19:19]  Loaded 2 plugins.
+
+[19:19:19] 
+[19:19:19] Filterscripts
+[19:19:19] ---------------
+[19:19:19]   Loaded 0 filterscripts.
+
+[19:19:19] MySQL Connection Successful!
+[19:19:19] Number of vehicle models: 0
+[19:19:19] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:24:36] filterscripts = ""  (string)
+[19:24:36] 
+[19:24:36] Server Plugins
+[19:24:36] --------------
+[19:24:36]  Loading plugin: streamer.dll
+[19:24:36] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:24:36]   Loaded.
+[19:24:36]  Loading plugin: mysql.dll
+[19:24:36]  >> plugin.mysql: R41-4 successfully loaded.
+[19:24:36]   Loaded.
+[19:24:36]  Loaded 2 plugins.
+
+[19:24:36] 
+[19:24:36] Filterscripts
+[19:24:36] ---------------
+[19:24:36]   Loaded 0 filterscripts.
+
+[19:24:36] MySQL Connection Successful!
+[19:24:36] Number of vehicle models: 0
+[19:24:36] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:44:08] filterscripts = ""  (string)
+[19:44:08] 
+[19:44:08] Server Plugins
+[19:44:08] --------------
+[19:44:08]  Loading plugin: streamer.dll
+[19:44:08] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:44:08]   Loaded.
+[19:44:08]  Loading plugin: mysql.dll
+[19:44:08]  >> plugin.mysql: R41-4 successfully loaded.
+[19:44:08]   Loaded.
+[19:44:08]  Loading plugin: sscanf.dll
+[19:44:08] 
+[19:44:08]  ===============================
+[19:44:08] 
+[19:44:08]       sscanf plugin loaded.     
+[19:44:08] 
+[19:44:08]          Version: 2.13.8
+[19:44:08] 
+[19:44:08]    (c) 2022 Alex "Y_Less" Cole  
+[19:44:08] 
+[19:44:08]  ===============================
+[19:44:08] 
+[19:44:08]   Loaded.
+[19:44:08]  Loaded 3 plugins.
+
+[19:44:08] 
+[19:44:08] Filterscripts
+[19:44:08] ---------------
+[19:44:08]   Loaded 0 filterscripts.
+
+[19:44:08] MySQL Connection Successful!
+[19:44:08] Number of vehicle models: 0
+[19:44:08] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:44:17] filterscripts = ""  (string)
+[19:44:17] 
+[19:44:17] Server Plugins
+[19:44:17] --------------
+[19:44:17]  Loading plugin: streamer.dll
+[19:44:17] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:44:17]   Loaded.
+[19:44:17]  Loading plugin: mysql.dll
+[19:44:17]  >> plugin.mysql: R41-4 successfully loaded.
+[19:44:17]   Loaded.
+[19:44:17]  Loading plugin: sscanf.dll
+[19:44:17] 
+[19:44:17]  ===============================
+[19:44:17] 
+[19:44:17]       sscanf plugin loaded.     
+[19:44:17] 
+[19:44:17]          Version: 2.13.8
+[19:44:17] 
+[19:44:17]    (c) 2022 Alex "Y_Less" Cole  
+[19:44:17] 
+[19:44:17]  ===============================
+[19:44:17] 
+[19:44:17]   Loaded.
+[19:44:17]  Loaded 3 plugins.
+
+[19:44:17] 
+[19:44:17] Filterscripts
+[19:44:17] ---------------
+[19:44:17]   Loaded 0 filterscripts.
+
+[19:44:17] MySQL Connection Successful!
+[19:44:17] Number of vehicle models: 0
+[19:44:18] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:49:17] filterscripts = ""  (string)
+[19:49:17] 
+[19:49:17] Server Plugins
+[19:49:17] --------------
+[19:49:17]  Loading plugin: streamer.dll
+[19:49:17] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:49:17]   Loaded.
+[19:49:17]  Loading plugin: mysql.dll
+[19:49:17]  >> plugin.mysql: R41-4 successfully loaded.
+[19:49:17]   Loaded.
+[19:49:17]  Loading plugin: sscanf.dll
+[19:49:17] 
+[19:49:17]  ===============================
+[19:49:17] 
+[19:49:17]       sscanf plugin loaded.     
+[19:49:17] 
+[19:49:17]          Version: 2.13.8
+[19:49:17] 
+[19:49:17]    (c) 2022 Alex "Y_Less" Cole  
+[19:49:17] 
+[19:49:17]  ===============================
+[19:49:17] 
+[19:49:17]   Loaded.
+[19:49:17]  Loaded 3 plugins.
+
+[19:49:17] 
+[19:49:17] Filterscripts
+[19:49:17] ---------------
+[19:49:17]   Loaded 0 filterscripts.
+
+[19:49:17] MySQL Connection Successful!
+[19:49:17] Number of vehicle models: 0
+[19:49:17] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:53:56] filterscripts = ""  (string)
+[19:53:56] 
+[19:53:56] Server Plugins
+[19:53:56] --------------
+[19:53:56]  Loading plugin: streamer.dll
+[19:53:56] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:53:56]   Loaded.
+[19:53:56]  Loading plugin: mysql.dll
+[19:53:56]  >> plugin.mysql: R41-4 successfully loaded.
+[19:53:56]   Loaded.
+[19:53:56]  Loading plugin: sscanf.dll
+[19:53:56] 
+[19:53:56]  ===============================
+[19:53:56] 
+[19:53:56]       sscanf plugin loaded.     
+[19:53:56] 
+[19:53:56]          Version: 2.13.8
+[19:53:56] 
+[19:53:56]    (c) 2022 Alex "Y_Less" Cole  
+[19:53:56] 
+[19:53:56]  ===============================
+[19:53:56] 
+[19:53:56]   Loaded.
+[19:53:56]  Loaded 3 plugins.
+
+[19:53:56] 
+[19:53:56] Filterscripts
+[19:53:56] ---------------
+[19:53:56]   Loaded 0 filterscripts.
+
+[19:53:56] MySQL Connection Successful!
+[19:53:56] Number of vehicle models: 0
+[19:53:56] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:56:54] filterscripts = ""  (string)
+[19:56:54] 
+[19:56:54] Server Plugins
+[19:56:54] --------------
+[19:56:54]  Loading plugin: streamer.dll
+[19:56:54] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:56:54]   Loaded.
+[19:56:54]  Loading plugin: mysql.dll
+[19:56:54]  >> plugin.mysql: R41-4 successfully loaded.
+[19:56:54]   Loaded.
+[19:56:54]  Loading plugin: sscanf.dll
+[19:56:54] 
+[19:56:54]  ===============================
+[19:56:54] 
+[19:56:54]       sscanf plugin loaded.     
+[19:56:54] 
+[19:56:54]          Version: 2.13.8
+[19:56:54] 
+[19:56:54]    (c) 2022 Alex "Y_Less" Cole  
+[19:56:54] 
+[19:56:54]  ===============================
+[19:56:54] 
+[19:56:54]   Loaded.
+[19:56:54]  Loaded 3 plugins.
+
+[19:56:54] 
+[19:56:54] Filterscripts
+[19:56:54] ---------------
+[19:56:54]   Loaded 0 filterscripts.
+
+[19:56:54] MySQL Connection Successful!
+[19:56:54] Number of vehicle models: 0
+[19:56:54] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:57:10] filterscripts = ""  (string)
+[19:57:10] 
+[19:57:10] Server Plugins
+[19:57:10] --------------
+[19:57:10]  Loading plugin: streamer.dll
+[19:57:10] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:57:10]   Loaded.
+[19:57:10]  Loading plugin: mysql.dll
+[19:57:10]  >> plugin.mysql: R41-4 successfully loaded.
+[19:57:10]   Loaded.
+[19:57:10]  Loading plugin: sscanf.dll
+[19:57:10] 
+[19:57:10]  ===============================
+[19:57:10] 
+[19:57:10]       sscanf plugin loaded.     
+[19:57:10] 
+[19:57:10]          Version: 2.13.8
+[19:57:10] 
+[19:57:10]    (c) 2022 Alex "Y_Less" Cole  
+[19:57:10] 
+[19:57:10]  ===============================
+[19:57:10] 
+[19:57:10]   Loaded.
+[19:57:10]  Loaded 3 plugins.
+
+[19:57:10] 
+[19:57:10] Filterscripts
+[19:57:10] ---------------
+[19:57:10]   Loaded 0 filterscripts.
+
+[19:57:10] MySQL Connection Successful!
+[19:57:10] Number of vehicle models: 0
+[19:57:10] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:59:21] filterscripts = ""  (string)
+[19:59:21] 
+[19:59:21] Server Plugins
+[19:59:21] --------------
+[19:59:21]  Loading plugin: streamer.dll
+[19:59:21] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:59:21]   Loaded.
+[19:59:21]  Loading plugin: mysql.dll
+[19:59:21]  >> plugin.mysql: R41-4 successfully loaded.
+[19:59:21]   Loaded.
+[19:59:21]  Loading plugin: sscanf.dll
+[19:59:21] 
+[19:59:21]  ===============================
+[19:59:21] 
+[19:59:21]       sscanf plugin loaded.     
+[19:59:21] 
+[19:59:21]          Version: 2.13.8
+[19:59:21] 
+[19:59:21]    (c) 2022 Alex "Y_Less" Cole  
+[19:59:21] 
+[19:59:21]  ===============================
+[19:59:21] 
+[19:59:21]   Loaded.
+[19:59:21]  Loaded 3 plugins.
+
+[19:59:21] 
+[19:59:21] Filterscripts
+[19:59:21] ---------------
+[19:59:21]   Loaded 0 filterscripts.
+
+[19:59:21] MySQL Connection Successful!
+[19:59:21] Number of vehicle models: 0
+[19:59:21] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:59:34] filterscripts = ""  (string)
+[19:59:34] 
+[19:59:34] Server Plugins
+[19:59:34] --------------
+[19:59:34]  Loading plugin: streamer.dll
+[19:59:34] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:59:34]   Loaded.
+[19:59:34]  Loading plugin: mysql.dll
+[19:59:34]  >> plugin.mysql: R41-4 successfully loaded.
+[19:59:34]   Loaded.
+[19:59:34]  Loading plugin: sscanf.dll
+[19:59:34] 
+[19:59:34]  ===============================
+[19:59:34] 
+[19:59:34]       sscanf plugin loaded.     
+[19:59:34] 
+[19:59:34]          Version: 2.13.8
+[19:59:34] 
+[19:59:34]    (c) 2022 Alex "Y_Less" Cole  
+[19:59:34] 
+[19:59:34]  ===============================
+[19:59:34] 
+[19:59:34]   Loaded.
+[19:59:34]  Loaded 3 plugins.
+
+[19:59:34] 
+[19:59:34] Filterscripts
+[19:59:34] ---------------
+[19:59:34]   Loaded 0 filterscripts.
+
+[19:59:34] MySQL Connection Successful!
+[19:59:34] Number of vehicle models: 0
+[19:59:34] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:01:06] filterscripts = ""  (string)
+[20:01:06] 
+[20:01:06] Server Plugins
+[20:01:06] --------------
+[20:01:06]  Loading plugin: streamer.dll
+[20:01:06] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:01:06]   Loaded.
+[20:01:06]  Loading plugin: mysql.dll
+[20:01:06]  >> plugin.mysql: R41-4 successfully loaded.
+[20:01:06]   Loaded.
+[20:01:06]  Loading plugin: sscanf.dll
+[20:01:06] 
+[20:01:06]  ===============================
+[20:01:06] 
+[20:01:06]       sscanf plugin loaded.     
+[20:01:06] 
+[20:01:06]          Version: 2.13.8
+[20:01:06] 
+[20:01:06]    (c) 2022 Alex "Y_Less" Cole  
+[20:01:06] 
+[20:01:06]  ===============================
+[20:01:06] 
+[20:01:06]   Loaded.
+[20:01:06]  Loaded 3 plugins.
+
+[20:01:06] 
+[20:01:06] Filterscripts
+[20:01:06] ---------------
+[20:01:06]   Loaded 0 filterscripts.
+
+[20:01:06] MySQL Connection Successful!
+[20:01:06] Number of vehicle models: 0
+[20:01:06] [Auction] Loaded 5 containers
+[20:01:32] [connection] 192.168.127.1:53364 requests connection cookie.
+[20:01:33] [connection] incoming connection: 192.168.127.1:53364 id: 0
+[20:01:33] [join] awsd has joined the server (0:192.168.127.1)
+[20:01:43] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:10:13] filterscripts = ""  (string)
+[20:10:13] 
+[20:10:13] Server Plugins
+[20:10:13] --------------
+[20:10:13]  Loading plugin: streamer.dll
+[20:10:13] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:10:13]   Loaded.
+[20:10:13]  Loading plugin: mysql.dll
+[20:10:13]  >> plugin.mysql: R41-4 successfully loaded.
+[20:10:13]   Loaded.
+[20:10:13]  Loading plugin: sscanf.dll
+[20:10:13] 
+[20:10:13]  ===============================
+[20:10:13] 
+[20:10:13]       sscanf plugin loaded.     
+[20:10:13] 
+[20:10:13]          Version: 2.13.8
+[20:10:13] 
+[20:10:13]    (c) 2022 Alex "Y_Less" Cole  
+[20:10:13] 
+[20:10:13]  ===============================
+[20:10:13] 
+[20:10:13]   Loaded.
+[20:10:13]  Loaded 3 plugins.
+
+[20:10:13] 
+[20:10:13] Filterscripts
+[20:10:13] ---------------
+[20:10:13]   Loaded 0 filterscripts.
+
+[20:10:13] MySQL Connection Successful!
+[20:10:13] Number of vehicle models: 0
+[20:10:13] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:11:07] filterscripts = ""  (string)
+[20:11:07] 
+[20:11:07] Server Plugins
+[20:11:07] --------------
+[20:11:07]  Loading plugin: streamer.dll
+[20:11:07] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:11:07]   Loaded.
+[20:11:07]  Loading plugin: mysql.dll
+[20:11:07]  >> plugin.mysql: R41-4 successfully loaded.
+[20:11:07]   Loaded.
+[20:11:07]  Loading plugin: sscanf.dll
+[20:11:07] 
+[20:11:07]  ===============================
+[20:11:07] 
+[20:11:07]       sscanf plugin loaded.     
+[20:11:07] 
+[20:11:07]          Version: 2.13.8
+[20:11:07] 
+[20:11:07]    (c) 2022 Alex "Y_Less" Cole  
+[20:11:07] 
+[20:11:07]  ===============================
+[20:11:07] 
+[20:11:07]   Loaded.
+[20:11:07]  Loaded 3 plugins.
+
+[20:11:07] 
+[20:11:07] Filterscripts
+[20:11:07] ---------------
+[20:11:07]   Loaded 0 filterscripts.
+
+[20:11:07] MySQL Connection Successful!
+[20:11:07] Number of vehicle models: 0
+[20:11:07] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:14:13] filterscripts = ""  (string)
+[20:14:13] 
+[20:14:13] Server Plugins
+[20:14:13] --------------
+[20:14:13]  Loading plugin: streamer.dll
+[20:14:13] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:14:13]   Loaded.
+[20:14:13]  Loading plugin: mysql.dll
+[20:14:13]  >> plugin.mysql: R41-4 successfully loaded.
+[20:14:13]   Loaded.
+[20:14:13]  Loading plugin: sscanf.dll
+[20:14:13] 
+[20:14:13]  ===============================
+[20:14:13] 
+[20:14:13]       sscanf plugin loaded.     
+[20:14:13] 
+[20:14:13]          Version: 2.13.8
+[20:14:13] 
+[20:14:13]    (c) 2022 Alex "Y_Less" Cole  
+[20:14:13] 
+[20:14:13]  ===============================
+[20:14:13] 
+[20:14:13]   Loaded.
+[20:14:13]  Loaded 3 plugins.
+
+[20:14:13] 
+[20:14:13] Filterscripts
+[20:14:13] ---------------
+[20:14:13]   Loaded 0 filterscripts.
+
+[20:14:13] MySQL Connection Successful!
+[20:14:13] Number of vehicle models: 0
+[20:14:13] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:14:26] filterscripts = ""  (string)
+[20:14:26] 
+[20:14:26] Server Plugins
+[20:14:26] --------------
+[20:14:26]  Loading plugin: streamer.dll
+[20:14:26] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:14:26]   Loaded.
+[20:14:26]  Loading plugin: mysql.dll
+[20:14:26]  >> plugin.mysql: R41-4 successfully loaded.
+[20:14:26]   Loaded.
+[20:14:26]  Loading plugin: sscanf.dll
+[20:14:26] 
+[20:14:26]  ===============================
+[20:14:26] 
+[20:14:26]       sscanf plugin loaded.     
+[20:14:26] 
+[20:14:26]          Version: 2.13.8
+[20:14:26] 
+[20:14:26]    (c) 2022 Alex "Y_Less" Cole  
+[20:14:26] 
+[20:14:26]  ===============================
+[20:14:26] 
+[20:14:26]   Loaded.
+[20:14:26]  Loaded 3 plugins.
+
+[20:14:27] 
+[20:14:27] Filterscripts
+[20:14:27] ---------------
+[20:14:27]   Loaded 0 filterscripts.
+
+[20:14:27] MySQL Connection Successful!
+[20:14:27] Number of vehicle models: 0
+[20:14:27] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:14:48] filterscripts = ""  (string)
+[20:14:48] 
+[20:14:48] Server Plugins
+[20:14:48] --------------
+[20:14:48]  Loading plugin: streamer.dll
+[20:14:48] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:14:48]   Loaded.
+[20:14:48]  Loading plugin: mysql.dll
+[20:14:48]  >> plugin.mysql: R41-4 successfully loaded.
+[20:14:48]   Loaded.
+[20:14:48]  Loading plugin: sscanf.dll
+[20:14:48] 
+[20:14:48]  ===============================
+[20:14:48] 
+[20:14:48]       sscanf plugin loaded.     
+[20:14:48] 
+[20:14:48]          Version: 2.13.8
+[20:14:48] 
+[20:14:48]    (c) 2022 Alex "Y_Less" Cole  
+[20:14:48] 
+[20:14:48]  ===============================
+[20:14:48] 
+[20:14:48]   Loaded.
+[20:14:48]  Loaded 3 plugins.
+
+[20:14:48] 
+[20:14:48] Filterscripts
+[20:14:48] ---------------
+[20:14:48]   Loaded 0 filterscripts.
+
+[20:14:48] MySQL Connection Successful!
+[20:14:48] Number of vehicle models: 0
+[20:14:48] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:15:26] filterscripts = ""  (string)
+[20:15:26] 
+[20:15:26] Server Plugins
+[20:15:26] --------------
+[20:15:26]  Loading plugin: streamer.dll
+[20:15:26] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:15:26]   Loaded.
+[20:15:26]  Loading plugin: mysql.dll
+[20:15:26]  >> plugin.mysql: R41-4 successfully loaded.
+[20:15:26]   Loaded.
+[20:15:26]  Loading plugin: sscanf.dll
+[20:15:26] 
+[20:15:26]  ===============================
+[20:15:26] 
+[20:15:26]       sscanf plugin loaded.     
+[20:15:26] 
+[20:15:26]          Version: 2.13.8
+[20:15:26] 
+[20:15:26]    (c) 2022 Alex "Y_Less" Cole  
+[20:15:26] 
+[20:15:26]  ===============================
+[20:15:26] 
+[20:15:26]   Loaded.
+[20:15:26]  Loaded 3 plugins.
+
+[20:15:26] 
+[20:15:26] Filterscripts
+[20:15:26] ---------------
+[20:15:26]   Loaded 0 filterscripts.
+
+[20:15:26] MySQL Connection Successful!
+[20:15:26] Number of vehicle models: 0
+[20:15:26] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:15:46] filterscripts = ""  (string)
+[20:15:46] 
+[20:15:46] Server Plugins
+[20:15:46] --------------
+[20:15:46]  Loading plugin: streamer.dll
+[20:15:46] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:15:46]   Loaded.
+[20:15:46]  Loading plugin: mysql.dll
+[20:15:46]  >> plugin.mysql: R41-4 successfully loaded.
+[20:15:46]   Loaded.
+[20:15:46]  Loading plugin: sscanf.dll
+[20:15:46] 
+[20:15:46]  ===============================
+[20:15:46] 
+[20:15:46]       sscanf plugin loaded.     
+[20:15:46] 
+[20:15:46]          Version: 2.13.8
+[20:15:46] 
+[20:15:46]    (c) 2022 Alex "Y_Less" Cole  
+[20:15:46] 
+[20:15:46]  ===============================
+[20:15:46] 
+[20:15:46]   Loaded.
+[20:15:46]  Loaded 3 plugins.
+
+[20:15:46] 
+[20:15:46] Filterscripts
+[20:15:46] ---------------
+[20:15:46]   Loaded 0 filterscripts.
+
+[20:15:46] MySQL Connection Successful!
+[20:15:46] Number of vehicle models: 0
+[20:15:46] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:15:57] filterscripts = ""  (string)
+[20:15:57] 
+[20:15:57] Server Plugins
+[20:15:57] --------------
+[20:15:57]  Loading plugin: streamer.dll
+[20:15:57] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:15:57]   Loaded.
+[20:15:57]  Loading plugin: mysql.dll
+[20:15:57]  >> plugin.mysql: R41-4 successfully loaded.
+[20:15:57]   Loaded.
+[20:15:57]  Loading plugin: sscanf.dll
+[20:15:57] 
+[20:15:57]  ===============================
+[20:15:57] 
+[20:15:57]       sscanf plugin loaded.     
+[20:15:57] 
+[20:15:57]          Version: 2.13.8
+[20:15:57] 
+[20:15:57]    (c) 2022 Alex "Y_Less" Cole  
+[20:15:57] 
+[20:15:57]  ===============================
+[20:15:57] 
+[20:15:57]   Loaded.
+[20:15:57]  Loaded 3 plugins.
+
+[20:15:57] 
+[20:15:57] Filterscripts
+[20:15:57] ---------------
+[20:15:57]   Loaded 0 filterscripts.
+
+[20:15:57] MySQL Connection Successful!
+[20:15:57] Number of vehicle models: 0
+[20:15:57] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:16:45] filterscripts = ""  (string)
+[20:16:45] 
+[20:16:45] Server Plugins
+[20:16:45] --------------
+[20:16:45]  Loading plugin: streamer.dll
+[20:16:45] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:16:45]   Loaded.
+[20:16:45]  Loading plugin: mysql.dll
+[20:16:45]  >> plugin.mysql: R41-4 successfully loaded.
+[20:16:45]   Loaded.
+[20:16:45]  Loading plugin: sscanf.dll
+[20:16:45] 
+[20:16:45]  ===============================
+[20:16:45] 
+[20:16:45]       sscanf plugin loaded.     
+[20:16:45] 
+[20:16:45]          Version: 2.13.8
+[20:16:45] 
+[20:16:45]    (c) 2022 Alex "Y_Less" Cole  
+[20:16:45] 
+[20:16:45]  ===============================
+[20:16:45] 
+[20:16:45]   Loaded.
+[20:16:45]  Loaded 3 plugins.
+
+[20:16:45] 
+[20:16:45] Filterscripts
+[20:16:45] ---------------
+[20:16:45]   Loaded 0 filterscripts.
+
+[20:16:45] MySQL Connection Successful!
+[20:16:45] Number of vehicle models: 0
+[20:16:45] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:19:16] filterscripts = ""  (string)
+[20:19:16] 
+[20:19:16] Server Plugins
+[20:19:16] --------------
+[20:19:16]  Loading plugin: streamer.dll
+[20:19:16] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:19:16]   Loaded.
+[20:19:16]  Loading plugin: mysql.dll
+[20:19:16]  >> plugin.mysql: R41-4 successfully loaded.
+[20:19:16]   Loaded.
+[20:19:16]  Loading plugin: sscanf.dll
+[20:19:16] 
+[20:19:16]  ===============================
+[20:19:16] 
+[20:19:16]       sscanf plugin loaded.     
+[20:19:16] 
+[20:19:16]          Version: 2.13.8
+[20:19:16] 
+[20:19:16]    (c) 2022 Alex "Y_Less" Cole  
+[20:19:16] 
+[20:19:16]  ===============================
+[20:19:16] 
+[20:19:16]   Loaded.
+[20:19:16]  Loaded 3 plugins.
+
+[20:19:16] 
+[20:19:16] Filterscripts
+[20:19:16] ---------------
+[20:19:16]   Loaded 0 filterscripts.
+
+[20:19:16] MySQL Connection Successful!
+[20:19:16] Number of vehicle models: 0
+[20:19:16] [Auction] Loaded 5 containers
+[20:19:39] [connection] 192.168.127.1:53588 requests connection cookie.
+[20:19:40] [connection] incoming connection: 192.168.127.1:53588 id: 0
+[20:19:40] [join] awsd has joined the server (0:192.168.127.1)
+[20:21:32] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:24:24] filterscripts = ""  (string)
+[20:24:24] 
+[20:24:24] Server Plugins
+[20:24:24] --------------
+[20:24:24]  Loading plugin: streamer.dll
+[20:24:24] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:24:24]   Loaded.
+[20:24:24]  Loading plugin: mysql.dll
+[20:24:24]  >> plugin.mysql: R41-4 successfully loaded.
+[20:24:24]   Loaded.
+[20:24:24]  Loading plugin: sscanf.dll
+[20:24:24] 
+[20:24:24]  ===============================
+[20:24:24] 
+[20:24:24]       sscanf plugin loaded.     
+[20:24:24] 
+[20:24:24]          Version: 2.13.8
+[20:24:24] 
+[20:24:24]    (c) 2022 Alex "Y_Less" Cole  
+[20:24:24] 
+[20:24:24]  ===============================
+[20:24:24] 
+[20:24:24]   Loaded.
+[20:24:24]  Loaded 3 plugins.
+
+[20:24:24] 
+[20:24:24] Filterscripts
+[20:24:24] ---------------
+[20:24:24]   Loaded 0 filterscripts.
+
+[20:24:24] MySQL Connection Successful!
+[20:24:24] Number of vehicle models: 0
+[20:24:24] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:24:51] filterscripts = ""  (string)
+[20:24:51] 
+[20:24:51] Server Plugins
+[20:24:51] --------------
+[20:24:51]  Loading plugin: streamer.dll
+[20:24:51] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:24:51]   Loaded.
+[20:24:51]  Loading plugin: mysql.dll
+[20:24:51]  >> plugin.mysql: R41-4 successfully loaded.
+[20:24:51]   Loaded.
+[20:24:51]  Loading plugin: sscanf.dll
+[20:24:51] 
+[20:24:51]  ===============================
+[20:24:51] 
+[20:24:51]       sscanf plugin loaded.     
+[20:24:51] 
+[20:24:51]          Version: 2.13.8
+[20:24:51] 
+[20:24:51]    (c) 2022 Alex "Y_Less" Cole  
+[20:24:51] 
+[20:24:51]  ===============================
+[20:24:51] 
+[20:24:51]   Loaded.
+[20:24:51]  Loaded 3 plugins.
+
+[20:24:51] 
+[20:24:51] Filterscripts
+[20:24:51] ---------------
+[20:24:51]   Loaded 0 filterscripts.
+
+[20:24:51] MySQL Connection Successful!
+[20:24:51] Number of vehicle models: 0
+[20:24:51] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:25:27] filterscripts = ""  (string)
+[20:25:27] 
+[20:25:27] Server Plugins
+[20:25:27] --------------
+[20:25:27]  Loading plugin: streamer.dll
+[20:25:28] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:25:28]   Loaded.
+[20:25:28]  Loading plugin: mysql.dll
+[20:25:28]  >> plugin.mysql: R41-4 successfully loaded.
+[20:25:28]   Loaded.
+[20:25:28]  Loading plugin: sscanf.dll
+[20:25:28] 
+[20:25:28]  ===============================
+[20:25:28] 
+[20:25:28]       sscanf plugin loaded.     
+[20:25:28] 
+[20:25:28]          Version: 2.13.8
+[20:25:28] 
+[20:25:28]    (c) 2022 Alex "Y_Less" Cole  
+[20:25:28] 
+[20:25:28]  ===============================
+[20:25:28] 
+[20:25:28]   Loaded.
+[20:25:28]  Loaded 3 plugins.
+
+[20:25:28] 
+[20:25:28] Filterscripts
+[20:25:28] ---------------
+[20:25:28]   Loaded 0 filterscripts.
+
+[20:25:28] MySQL Connection Successful!
+[20:25:28] Number of vehicle models: 0
+[20:25:28] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:25:32] filterscripts = ""  (string)
+[20:25:32] 
+[20:25:32] Server Plugins
+[20:25:32] --------------
+[20:25:32]  Loading plugin: streamer.dll
+[20:25:32] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:25:32]   Loaded.
+[20:25:32]  Loading plugin: mysql.dll
+[20:25:32]  >> plugin.mysql: R41-4 successfully loaded.
+[20:25:32]   Loaded.
+[20:25:32]  Loading plugin: sscanf.dll
+[20:25:32] 
+[20:25:32]  ===============================
+[20:25:32] 
+[20:25:32]       sscanf plugin loaded.     
+[20:25:32] 
+[20:25:32]          Version: 2.13.8
+[20:25:32] 
+[20:25:32]    (c) 2022 Alex "Y_Less" Cole  
+[20:25:32] 
+[20:25:32]  ===============================
+[20:25:32] 
+[20:25:32]   Loaded.
+[20:25:32]  Loaded 3 plugins.
+
+[20:25:32] 
+[20:25:32] Filterscripts
+[20:25:32] ---------------
+[20:25:32]   Loaded 0 filterscripts.
+
+[20:25:32] MySQL Connection Successful!
+[20:25:32] Number of vehicle models: 0
+[20:25:32] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:28:42] filterscripts = ""  (string)
+[20:28:42] 
+[20:28:42] Server Plugins
+[20:28:42] --------------
+[20:28:42]  Loading plugin: streamer.dll
+[20:28:42] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:28:42]   Loaded.
+[20:28:42]  Loading plugin: mysql.dll
+[20:28:42]  >> plugin.mysql: R41-4 successfully loaded.
+[20:28:42]   Loaded.
+[20:28:42]  Loading plugin: sscanf.dll
+[20:28:42] 
+[20:28:42]  ===============================
+[20:28:42] 
+[20:28:42]       sscanf plugin loaded.     
+[20:28:42] 
+[20:28:42]          Version: 2.13.8
+[20:28:42] 
+[20:28:42]    (c) 2022 Alex "Y_Less" Cole  
+[20:28:42] 
+[20:28:42]  ===============================
+[20:28:42] 
+[20:28:42]   Loaded.
+[20:28:42]  Loaded 3 plugins.
+
+[20:28:42] 
+[20:28:42] Filterscripts
+[20:28:42] ---------------
+[20:28:42]   Loaded 0 filterscripts.
+
+[20:28:42] MySQL Connection Successful!
+[20:28:42] Number of vehicle models: 0
+[20:28:42] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:31:02] filterscripts = ""  (string)
+[20:31:02] 
+[20:31:02] Server Plugins
+[20:31:02] --------------
+[20:31:02]  Loading plugin: streamer.dll
+[20:31:02] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:31:02]   Loaded.
+[20:31:02]  Loading plugin: mysql.dll
+[20:31:02]  >> plugin.mysql: R41-4 successfully loaded.
+[20:31:02]   Loaded.
+[20:31:02]  Loading plugin: sscanf.dll
+[20:31:02] 
+[20:31:02]  ===============================
+[20:31:02] 
+[20:31:02]       sscanf plugin loaded.     
+[20:31:02] 
+[20:31:02]          Version: 2.13.8
+[20:31:02] 
+[20:31:02]    (c) 2022 Alex "Y_Less" Cole  
+[20:31:02] 
+[20:31:02]  ===============================
+[20:31:02] 
+[20:31:02]   Loaded.
+[20:31:02]  Loaded 3 plugins.
+
+[20:31:02] 
+[20:31:02] Filterscripts
+[20:31:02] ---------------
+[20:31:02]   Loaded 0 filterscripts.
+
+[20:31:02] MySQL Connection Successful!
+[20:31:02] Number of vehicle models: 0
+[20:31:02] [Auction] Loaded 5 containers
+[20:31:04] [connection] 192.168.127.1:64511 requests connection cookie.
+[20:31:05] [connection] incoming connection: 192.168.127.1:64511 id: 0
+[20:31:06] [join] awsd has joined the server (0:192.168.127.1)
+[20:31:31] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:34:07] filterscripts = ""  (string)
+[20:34:07] 
+[20:34:07] Server Plugins
+[20:34:07] --------------
+[20:34:07]  Loading plugin: streamer.dll
+[20:34:07] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:34:07]   Loaded.
+[20:34:07]  Loading plugin: mysql.dll
+[20:34:07]  >> plugin.mysql: R41-4 successfully loaded.
+[20:34:07]   Loaded.
+[20:34:07]  Loading plugin: sscanf.dll
+[20:34:07] 
+[20:34:07]  ===============================
+[20:34:07] 
+[20:34:07]       sscanf plugin loaded.     
+[20:34:07] 
+[20:34:07]          Version: 2.13.8
+[20:34:07] 
+[20:34:07]    (c) 2022 Alex "Y_Less" Cole  
+[20:34:07] 
+[20:34:07]  ===============================
+[20:34:07] 
+[20:34:07]   Loaded.
+[20:34:07]  Loaded 3 plugins.
+
+[20:34:07] 
+[20:34:07] Filterscripts
+[20:34:07] ---------------
+[20:34:07]   Loaded 0 filterscripts.
+
+[20:34:07] MySQL Connection Successful!
+[20:34:07] Number of vehicle models: 0
+[20:34:07] [Auction] Loaded 5 containers
+[20:34:10] [connection] 192.168.127.1:64288 requests connection cookie.
+[20:34:11] [connection] incoming connection: 192.168.127.1:64288 id: 0
+[20:34:11] [join] awsd has joined the server (0:192.168.127.1)
+[20:38:35] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[15:23:38] filterscripts = ""  (string)
+[15:23:38] 
+[15:23:38] Server Plugins
+[15:23:38] --------------
+[15:23:38]  Loading plugin: streamer.dll
+[15:23:38] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[15:23:38]   Loaded.
+[15:23:38]  Loading plugin: mysql.dll
+[15:23:38]  >> plugin.mysql: R41-4 successfully loaded.
+[15:23:38]   Loaded.
+[15:23:38]  Loading plugin: sscanf.dll
+[15:23:38] 
+[15:23:38]  ===============================
+[15:23:38] 
+[15:23:38]       sscanf plugin loaded.     
+[15:23:38] 
+[15:23:38]          Version: 2.13.8
+[15:23:38] 
+[15:23:38]    (c) 2022 Alex "Y_Less" Cole  
+[15:23:38] 
+[15:23:38]  ===============================
+[15:23:38] 
+[15:23:38]   Loaded.
+[15:23:38]  Loaded 3 plugins.
+
+[15:23:38] 
+[15:23:38] Filterscripts
+[15:23:38] ---------------
+[15:23:38]   Loaded 0 filterscripts.
+
+[15:23:38] MySQL Connection Successful!
+[15:23:38] Number of vehicle models: 0
+[15:23:38] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[15:30:36] filterscripts = ""  (string)
+[15:30:36] 
+[15:30:36] Server Plugins
+[15:30:36] --------------
+[15:30:36]  Loading plugin: streamer.dll
+[15:30:36] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[15:30:36]   Loaded.
+[15:30:36]  Loading plugin: mysql.dll
+[15:30:36]  >> plugin.mysql: R41-4 successfully loaded.
+[15:30:36]   Loaded.
+[15:30:36]  Loading plugin: sscanf.dll
+[15:30:36] 
+[15:30:36]  ===============================
+[15:30:36] 
+[15:30:36]       sscanf plugin loaded.     
+[15:30:36] 
+[15:30:36]          Version: 2.13.8
+[15:30:36] 
+[15:30:36]    (c) 2022 Alex "Y_Less" Cole  
+[15:30:36] 
+[15:30:36]  ===============================
+[15:30:36] 
+[15:30:36]   Loaded.
+[15:30:36]  Loaded 3 plugins.
+
+[15:30:36] 
+[15:30:36] Filterscripts
+[15:30:36] ---------------
+[15:30:36]   Loaded 0 filterscripts.
+
+[15:30:36] MySQL Connection Successful!
+[15:30:36] Number of vehicle models: 0
+[15:30:36] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[15:35:27] filterscripts = ""  (string)
+[15:35:27] 
+[15:35:27] Server Plugins
+[15:35:27] --------------
+[15:35:27]  Loading plugin: streamer.dll
+[15:35:27] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[15:35:27]   Loaded.
+[15:35:27]  Loading plugin: mysql.dll
+[15:35:28]  >> plugin.mysql: R41-4 successfully loaded.
+[15:35:28]   Loaded.
+[15:35:28]  Loading plugin: sscanf.dll
+[15:35:28] 
+[15:35:28]  ===============================
+[15:35:28] 
+[15:35:28]       sscanf plugin loaded.     
+[15:35:28] 
+[15:35:28]          Version: 2.13.8
+[15:35:28] 
+[15:35:28]    (c) 2022 Alex "Y_Less" Cole  
+[15:35:28] 
+[15:35:28]  ===============================
+[15:35:28] 
+[15:35:28]   Loaded.
+[15:35:28]  Loaded 3 plugins.
+
+[15:35:28] 
+[15:35:28] Filterscripts
+[15:35:28] ---------------
+[15:35:28]   Loaded 0 filterscripts.
+
+[15:35:28] MySQL Connection Successful!
+[15:35:28] Number of vehicle models: 0
+[15:35:28] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[15:40:30] filterscripts = ""  (string)
+[15:40:30] 
+[15:40:30] Server Plugins
+[15:40:30] --------------
+[15:40:30]  Loading plugin: streamer.dll
+[15:40:30] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[15:40:30]   Loaded.
+[15:40:30]  Loading plugin: mysql.dll
+[15:40:30]  >> plugin.mysql: R41-4 successfully loaded.
+[15:40:30]   Loaded.
+[15:40:30]  Loading plugin: sscanf.dll
+[15:40:30] 
+[15:40:30]  ===============================
+[15:40:30] 
+[15:40:30]       sscanf plugin loaded.     
+[15:40:30] 
+[15:40:30]          Version: 2.13.8
+[15:40:30] 
+[15:40:30]    (c) 2022 Alex "Y_Less" Cole  
+[15:40:30] 
+[15:40:30]  ===============================
+[15:40:30] 
+[15:40:30]   Loaded.
+[15:40:30]  Loaded 3 plugins.
+
+[15:40:30] 
+[15:40:30] Filterscripts
+[15:40:30] ---------------
+[15:40:30]   Loaded 0 filterscripts.
+
+[15:40:30] MySQL Connection Successful!
+[15:40:30] Number of vehicle models: 0
+[15:40:30] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[15:42:25] filterscripts = ""  (string)
+[15:42:25] 
+[15:42:25] Server Plugins
+[15:42:25] --------------
+[15:42:25]  Loading plugin: streamer.dll
+[15:42:25] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[15:42:25]   Loaded.
+[15:42:25]  Loading plugin: mysql.dll
+[15:42:25]  >> plugin.mysql: R41-4 successfully loaded.
+[15:42:25]   Loaded.
+[15:42:25]  Loading plugin: sscanf.dll
+[15:42:25] 
+[15:42:25]  ===============================
+[15:42:25] 
+[15:42:25]       sscanf plugin loaded.     
+[15:42:25] 
+[15:42:25]          Version: 2.13.8
+[15:42:25] 
+[15:42:25]    (c) 2022 Alex "Y_Less" Cole  
+[15:42:25] 
+[15:42:25]  ===============================
+[15:42:25] 
+[15:42:25]   Loaded.
+[15:42:25]  Loaded 3 plugins.
+
+[15:42:25] 
+[15:42:25] Filterscripts
+[15:42:25] ---------------
+[15:42:25]   Loaded 0 filterscripts.
+
+[15:42:25] MySQL Connection Successful!
+[15:42:25] Number of vehicle models: 0
+[15:42:25] [Auction] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[15:59:51] filterscripts = ""  (string)
+[15:59:51] 
+[15:59:51] Server Plugins
+[15:59:51] --------------
+[15:59:51]  Loading plugin: streamer.dll
+[15:59:51] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[15:59:51]   Loaded.
+[15:59:51]  Loading plugin: mysql.dll
+[15:59:51]  >> plugin.mysql: R41-4 successfully loaded.
+[15:59:51]   Loaded.
+[15:59:51]  Loading plugin: sscanf.dll
+[15:59:51] 
+[15:59:51]  ===============================
+[15:59:51] 
+[15:59:51]       sscanf plugin loaded.     
+[15:59:51] 
+[15:59:51]          Version: 2.13.8
+[15:59:51] 
+[15:59:51]    (c) 2022 Alex "Y_Less" Cole  
+[15:59:51] 
+[15:59:51]  ===============================
+[15:59:51] 
+[15:59:51]   Loaded.
+[15:59:51]  Loaded 3 plugins.
+
+[15:59:51] 
+[15:59:51] Filterscripts
+[15:59:51] ---------------
+[15:59:51]   Loaded 0 filterscripts.
+
+[15:59:51] MySQL Connection Successful!
+[15:59:51] Number of vehicle models: 0
+[15:59:52] [Auction Started] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[16:12:33] filterscripts = ""  (string)
+[16:12:33] 
+[16:12:33] Server Plugins
+[16:12:33] --------------
+[16:12:33]  Loading plugin: streamer.dll
+[16:12:33] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[16:12:33]   Loaded.
+[16:12:33]  Loading plugin: mysql.dll
+[16:12:33]  >> plugin.mysql: R41-4 successfully loaded.
+[16:12:33]   Loaded.
+[16:12:33]  Loading plugin: sscanf.dll
+[16:12:33] 
+[16:12:33]  ===============================
+[16:12:33] 
+[16:12:33]       sscanf plugin loaded.     
+[16:12:33] 
+[16:12:33]          Version: 2.13.8
+[16:12:33] 
+[16:12:33]    (c) 2022 Alex "Y_Less" Cole  
+[16:12:33] 
+[16:12:33]  ===============================
+[16:12:33] 
+[16:12:33]   Loaded.
+[16:12:33]  Loaded 3 plugins.
+
+[16:12:33] 
+[16:12:33] Filterscripts
+[16:12:33] ---------------
+[16:12:33]   Loaded 0 filterscripts.
+
+[16:12:33] MySQL Connection Successful!
+[16:12:33] Number of vehicle models: 0
+[16:12:33] [Auction Started] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[16:23:07] filterscripts = ""  (string)
+[16:23:07] 
+[16:23:07] Server Plugins
+[16:23:07] --------------
+[16:23:07]  Loading plugin: streamer.dll
+[16:23:07] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[16:23:07]   Loaded.
+[16:23:07]  Loading plugin: mysql.dll
+[16:23:07]  >> plugin.mysql: R41-4 successfully loaded.
+[16:23:07]   Loaded.
+[16:23:07]  Loading plugin: sscanf.dll
+[16:23:07] 
+[16:23:07]  ===============================
+[16:23:07] 
+[16:23:07]       sscanf plugin loaded.     
+[16:23:07] 
+[16:23:07]          Version: 2.13.8
+[16:23:07] 
+[16:23:07]    (c) 2022 Alex "Y_Less" Cole  
+[16:23:07] 
+[16:23:07]  ===============================
+[16:23:07] 
+[16:23:07]   Loaded.
+[16:23:07]  Loaded 3 plugins.
+
+[16:23:07] 
+[16:23:07] Filterscripts
+[16:23:07] ---------------
+[16:23:07]   Loaded 0 filterscripts.
+
+[16:23:07] MySQL Connection Successful!
+[16:23:07] Number of vehicle models: 0
+[16:23:07] [Auction Started] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[18:33:46] filterscripts = ""  (string)
+[18:33:46] 
+[18:33:46] Server Plugins
+[18:33:46] --------------
+[18:33:46]  Loading plugin: streamer.dll
+[18:33:46] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[18:33:46]   Loaded.
+[18:33:46]  Loading plugin: mysql.dll
+[18:33:46]  >> plugin.mysql: R41-4 successfully loaded.
+[18:33:46]   Loaded.
+[18:33:46]  Loading plugin: sscanf.dll
+[18:33:46] 
+[18:33:46]  ===============================
+[18:33:46] 
+[18:33:46]       sscanf plugin loaded.     
+[18:33:46] 
+[18:33:46]          Version: 2.13.8
+[18:33:46] 
+[18:33:46]    (c) 2022 Alex "Y_Less" Cole  
+[18:33:46] 
+[18:33:46]  ===============================
+[18:33:46] 
+[18:33:46]   Loaded.
+[18:33:46]  Loaded 3 plugins.
+
+[18:33:46] 
+[18:33:46] Filterscripts
+[18:33:46] ---------------
+[18:33:46]   Loaded 0 filterscripts.
+
+[18:33:46] MySQL Connection Successful!
+[18:33:46] Number of vehicle models: 0
+[18:33:46] [Auction Started] Loaded 5 containers
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:24:58] filterscripts = ""  (string)
+[19:24:58] 
+[19:24:58] Server Plugins
+[19:24:58] --------------
+[19:24:58]  Loading plugin: streamer.dll
+[19:24:58] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:24:58]   Loaded.
+[19:24:58]  Loading plugin: mysql.dll
+[19:24:58]  >> plugin.mysql: R41-4 successfully loaded.
+[19:24:58]   Loaded.
+[19:24:58]  Loading plugin: sscanf.dll
+[19:24:58] 
+[19:24:58]  ===============================
+[19:24:58] 
+[19:24:58]       sscanf plugin loaded.     
+[19:24:58] 
+[19:24:58]          Version: 2.13.8
+[19:24:58] 
+[19:24:58]    (c) 2022 Alex "Y_Less" Cole  
+[19:24:58] 
+[19:24:58]  ===============================
+[19:24:58] 
+[19:24:58]   Loaded.
+[19:24:58]  Loaded 3 plugins.
+
+[19:24:58] 
+[19:24:58] Filterscripts
+[19:24:58] ---------------
+[19:24:58]   Loaded 0 filterscripts.
+
+[19:24:58] MySQL Connection Successful!
+[19:24:58] Number of vehicle models: 0
+[19:25:05] --- Server Shutting Down.
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:25:12] filterscripts = ""  (string)
+[19:25:12] 
+[19:25:12] Server Plugins
+[19:25:12] --------------
+[19:25:12]  Loading plugin: streamer.dll
+[19:25:12] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:25:12]   Loaded.
+[19:25:12]  Loading plugin: mysql.dll
+[19:25:12]  >> plugin.mysql: R41-4 successfully loaded.
+[19:25:12]   Loaded.
+[19:25:12]  Loading plugin: sscanf.dll
+[19:25:12] 
+[19:25:12]  ===============================
+[19:25:12] 
+[19:25:12]       sscanf plugin loaded.     
+[19:25:12] 
+[19:25:12]          Version: 2.13.8
+[19:25:12] 
+[19:25:12]    (c) 2022 Alex "Y_Less" Cole  
+[19:25:12] 
+[19:25:12]  ===============================
+[19:25:12] 
+[19:25:12]   Loaded.
+[19:25:12]  Loaded 3 plugins.
+
+[19:25:12] 
+[19:25:12] Filterscripts
+[19:25:12] ---------------
+[19:25:12]   Loaded 0 filterscripts.
+
+[19:25:12] MySQL Connection Successful!
+[19:25:12] Number of vehicle models: 0
+[19:25:36] [connection] 192.168.127.1:65534 requests connection cookie.
+[19:25:37] [connection] incoming connection: 192.168.127.1:65534 id: 0
+[19:25:38] [join] awsd has joined the server (0:192.168.127.1)
+[19:26:10] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:29:02] filterscripts = ""  (string)
+[19:29:02] 
+[19:29:02] Server Plugins
+[19:29:02] --------------
+[19:29:02]  Loading plugin: streamer.dll
+[19:29:02] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:29:02]   Loaded.
+[19:29:02]  Loading plugin: mysql.dll
+[19:29:02]  >> plugin.mysql: R41-4 successfully loaded.
+[19:29:02]   Loaded.
+[19:29:02]  Loading plugin: sscanf.dll
+[19:29:02] 
+[19:29:02]  ===============================
+[19:29:02] 
+[19:29:02]       sscanf plugin loaded.     
+[19:29:02] 
+[19:29:02]          Version: 2.13.8
+[19:29:02] 
+[19:29:02]    (c) 2022 Alex "Y_Less" Cole  
+[19:29:02] 
+[19:29:02]  ===============================
+[19:29:02] 
+[19:29:02]   Loaded.
+[19:29:02]  Loaded 3 plugins.
+
+[19:29:02] 
+[19:29:02] Filterscripts
+[19:29:02] ---------------
+[19:29:02]   Loaded 0 filterscripts.
+
+[19:29:02] MySQL Connection Successful!
+[19:29:02] Number of vehicle models: 0
+[19:29:22] [connection] 192.168.127.1:61905 requests connection cookie.
+[19:29:23] [connection] incoming connection: 192.168.127.1:61905 id: 0
+[19:29:23] [join] awsd has joined the server (0:192.168.127.1)
+[19:29:45] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:32:33] filterscripts = ""  (string)
+[19:32:33] 
+[19:32:33] Server Plugins
+[19:32:33] --------------
+[19:32:33]  Loading plugin: streamer.dll
+[19:32:33] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:32:33]   Loaded.
+[19:32:33]  Loading plugin: mysql.dll
+[19:32:33]  >> plugin.mysql: R41-4 successfully loaded.
+[19:32:33]   Loaded.
+[19:32:33]  Loading plugin: sscanf.dll
+[19:32:33] 
+[19:32:33]  ===============================
+[19:32:33] 
+[19:32:33]       sscanf plugin loaded.     
+[19:32:33] 
+[19:32:33]          Version: 2.13.8
+[19:32:33] 
+[19:32:33]    (c) 2022 Alex "Y_Less" Cole  
+[19:32:33] 
+[19:32:33]  ===============================
+[19:32:33] 
+[19:32:33]   Loaded.
+[19:32:33]  Loaded 3 plugins.
+
+[19:32:33] 
+[19:32:33] Filterscripts
+[19:32:33] ---------------
+[19:32:33]   Loaded 0 filterscripts.
+
+[19:32:33] MySQL Connection Successful!
+[19:32:33] Number of vehicle models: 0
+[19:32:58] [connection] 192.168.127.1:50731 requests connection cookie.
+[19:32:59] [connection] incoming connection: 192.168.127.1:50731 id: 0
+[19:33:00] [join] awsd has joined the server (0:192.168.127.1)
+[19:33:00] [Auction Started] Loaded 5 containers
+[19:34:05] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:36:02] filterscripts = ""  (string)
+[19:36:02] 
+[19:36:02] Server Plugins
+[19:36:02] --------------
+[19:36:02]  Loading plugin: streamer.dll
+[19:36:02] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:36:02]   Loaded.
+[19:36:02]  Loading plugin: mysql.dll
+[19:36:02]  >> plugin.mysql: R41-4 successfully loaded.
+[19:36:02]   Loaded.
+[19:36:02]  Loading plugin: sscanf.dll
+[19:36:02] 
+[19:36:02]  ===============================
+[19:36:02] 
+[19:36:02]       sscanf plugin loaded.     
+[19:36:02] 
+[19:36:02]          Version: 2.13.8
+[19:36:02] 
+[19:36:02]    (c) 2022 Alex "Y_Less" Cole  
+[19:36:02] 
+[19:36:02]  ===============================
+[19:36:02] 
+[19:36:02]   Loaded.
+[19:36:02]  Loaded 3 plugins.
+
+[19:36:02] 
+[19:36:02] Filterscripts
+[19:36:02] ---------------
+[19:36:02]   Loaded 0 filterscripts.
+
+[19:36:02] MySQL Connection Successful!
+[19:36:02] Number of vehicle models: 0
+[19:36:32] [connection] 192.168.127.1:49446 requests connection cookie.
+[19:36:33] [connection] incoming connection: 192.168.127.1:49446 id: 0
+[19:36:33] [join] awsd has joined the server (0:192.168.127.1)
+[19:36:33] [Auction Started] Loaded 5 containers
+[19:37:03] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:37:54] filterscripts = ""  (string)
+[19:37:54] 
+[19:37:54] Server Plugins
+[19:37:54] --------------
+[19:37:54]  Loading plugin: streamer.dll
+[19:37:54] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:37:54]   Loaded.
+[19:37:54]  Loading plugin: mysql.dll
+[19:37:54]  >> plugin.mysql: R41-4 successfully loaded.
+[19:37:54]   Loaded.
+[19:37:54]  Loading plugin: sscanf.dll
+[19:37:54] 
+[19:37:54]  ===============================
+[19:37:54] 
+[19:37:54]       sscanf plugin loaded.     
+[19:37:54] 
+[19:37:54]          Version: 2.13.8
+[19:37:54] 
+[19:37:54]    (c) 2022 Alex "Y_Less" Cole  
+[19:37:54] 
+[19:37:54]  ===============================
+[19:37:54] 
+[19:37:54]   Loaded.
+[19:37:54]  Loaded 3 plugins.
+
+[19:37:54] 
+[19:37:54] Filterscripts
+[19:37:54] ---------------
+[19:37:54]   Loaded 0 filterscripts.
+
+[19:37:55] MySQL Connection Successful!
+[19:37:55] Number of vehicle models: 0
+[19:38:20] [connection] 192.168.127.1:53235 requests connection cookie.
+[19:38:21] [connection] incoming connection: 192.168.127.1:53235 id: 0
+[19:38:21] [join] awsd has joined the server (0:192.168.127.1)
+[19:38:21] [Auction Started] Loaded 5 containers
+[19:38:50] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:39:16] filterscripts = ""  (string)
+[19:39:16] 
+[19:39:16] Server Plugins
+[19:39:16] --------------
+[19:39:16]  Loading plugin: streamer.dll
+[19:39:16] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:39:16]   Loaded.
+[19:39:16]  Loading plugin: mysql.dll
+[19:39:16]  >> plugin.mysql: R41-4 successfully loaded.
+[19:39:16]   Loaded.
+[19:39:16]  Loading plugin: sscanf.dll
+[19:39:16] 
+[19:39:16]  ===============================
+[19:39:16] 
+[19:39:16]       sscanf plugin loaded.     
+[19:39:16] 
+[19:39:16]          Version: 2.13.8
+[19:39:16] 
+[19:39:16]    (c) 2022 Alex "Y_Less" Cole  
+[19:39:16] 
+[19:39:16]  ===============================
+[19:39:16] 
+[19:39:16]   Loaded.
+[19:39:16]  Loaded 3 plugins.
+
+[19:39:16] 
+[19:39:16] Filterscripts
+[19:39:16] ---------------
+[19:39:16]   Loaded 0 filterscripts.
+
+[19:39:16] MySQL Connection Successful!
+[19:39:16] Number of vehicle models: 0
+[19:39:37] [connection] 192.168.127.1:58931 requests connection cookie.
+[19:39:38] [connection] incoming connection: 192.168.127.1:58931 id: 0
+[19:39:38] [join] awsd has joined the server (0:192.168.127.1)
+[19:39:38] [Auction Started] Loaded 5 containers
+[19:40:04] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:40:26] filterscripts = ""  (string)
+[19:40:26] 
+[19:40:26] Server Plugins
+[19:40:26] --------------
+[19:40:26]  Loading plugin: streamer.dll
+[19:40:26] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:40:26]   Loaded.
+[19:40:26]  Loading plugin: mysql.dll
+[19:40:26]  >> plugin.mysql: R41-4 successfully loaded.
+[19:40:26]   Loaded.
+[19:40:26]  Loading plugin: sscanf.dll
+[19:40:26] 
+[19:40:26]  ===============================
+[19:40:26] 
+[19:40:26]       sscanf plugin loaded.     
+[19:40:26] 
+[19:40:26]          Version: 2.13.8
+[19:40:26] 
+[19:40:26]    (c) 2022 Alex "Y_Less" Cole  
+[19:40:26] 
+[19:40:26]  ===============================
+[19:40:26] 
+[19:40:26]   Loaded.
+[19:40:26]  Loaded 3 plugins.
+
+[19:40:26] 
+[19:40:26] Filterscripts
+[19:40:26] ---------------
+[19:40:26]   Loaded 0 filterscripts.
+
+[19:40:26] MySQL Connection Successful!
+[19:40:26] Number of vehicle models: 0
+[19:40:52] [connection] 192.168.127.1:64433 requests connection cookie.
+[19:40:53] [connection] incoming connection: 192.168.127.1:64433 id: 0
+[19:40:53] [join] awsd has joined the server (0:192.168.127.1)
+[19:40:53] [Auction Started] Loaded 5 containers
+[19:41:32] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:41:50] filterscripts = ""  (string)
+[19:41:50] 
+[19:41:50] Server Plugins
+[19:41:50] --------------
+[19:41:50]  Loading plugin: streamer.dll
+[19:41:50] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:41:50]   Loaded.
+[19:41:50]  Loading plugin: mysql.dll
+[19:41:50]  >> plugin.mysql: R41-4 successfully loaded.
+[19:41:50]   Loaded.
+[19:41:50]  Loading plugin: sscanf.dll
+[19:41:50] 
+[19:41:50]  ===============================
+[19:41:50] 
+[19:41:50]       sscanf plugin loaded.     
+[19:41:50] 
+[19:41:50]          Version: 2.13.8
+[19:41:50] 
+[19:41:50]    (c) 2022 Alex "Y_Less" Cole  
+[19:41:50] 
+[19:41:50]  ===============================
+[19:41:50] 
+[19:41:50]   Loaded.
+[19:41:50]  Loaded 3 plugins.
+
+[19:41:50] 
+[19:41:50] Filterscripts
+[19:41:50] ---------------
+[19:41:50]   Loaded 0 filterscripts.
+
+[19:41:50] MySQL Connection Successful!
+[19:41:50] Number of vehicle models: 0
+[19:42:12] [connection] 192.168.127.1:63664 requests connection cookie.
+[19:42:13] [connection] incoming connection: 192.168.127.1:63664 id: 0
+[19:42:14] [join] awsd has joined the server (0:192.168.127.1)
+[19:42:14] [Auction Started] Loaded 5 containers
+[19:42:46] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:55:15] filterscripts = ""  (string)
+[19:55:15] 
+[19:55:15] Server Plugins
+[19:55:15] --------------
+[19:55:15]  Loading plugin: streamer.dll
+[19:55:15] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:55:15]   Loaded.
+[19:55:15]  Loading plugin: mysql.dll
+[19:55:15]  >> plugin.mysql: R41-4 successfully loaded.
+[19:55:15]   Loaded.
+[19:55:15]  Loading plugin: sscanf.dll
+[19:55:15] 
+[19:55:15]  ===============================
+[19:55:15] 
+[19:55:15]       sscanf plugin loaded.     
+[19:55:15] 
+[19:55:15]          Version: 2.13.8
+[19:55:15] 
+[19:55:15]    (c) 2022 Alex "Y_Less" Cole  
+[19:55:15] 
+[19:55:15]  ===============================
+[19:55:15] 
+[19:55:15]   Loaded.
+[19:55:15]  Loaded 3 plugins.
+
+[19:55:15] 
+[19:55:15] Filterscripts
+[19:55:15] ---------------
+[19:55:15]   Loaded 0 filterscripts.
+
+[19:55:15] MySQL Connection Successful!
+[19:55:15] Number of vehicle models: 0
+[19:55:38] [connection] 192.168.127.1:49603 requests connection cookie.
+[19:55:39] [connection] incoming connection: 192.168.127.1:49603 id: 0
+[19:55:40] [join] awsd has joined the server (0:192.168.127.1)
+[19:55:40] [Auction Started] Loaded 5 containers
+[19:55:55] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:56:33] filterscripts = ""  (string)
+[19:56:33] 
+[19:56:33] Server Plugins
+[19:56:33] --------------
+[19:56:33]  Loading plugin: streamer.dll
+[19:56:33] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:56:33]   Loaded.
+[19:56:33]  Loading plugin: mysql.dll
+[19:56:33]  >> plugin.mysql: R41-4 successfully loaded.
+[19:56:33]   Loaded.
+[19:56:33]  Loading plugin: sscanf.dll
+[19:56:33] 
+[19:56:33]  ===============================
+[19:56:33] 
+[19:56:33]       sscanf plugin loaded.     
+[19:56:33] 
+[19:56:33]          Version: 2.13.8
+[19:56:33] 
+[19:56:33]    (c) 2022 Alex "Y_Less" Cole  
+[19:56:33] 
+[19:56:33]  ===============================
+[19:56:33] 
+[19:56:33]   Loaded.
+[19:56:33]  Loaded 3 plugins.
+
+[19:56:33] 
+[19:56:33] Filterscripts
+[19:56:33] ---------------
+[19:56:33]   Loaded 0 filterscripts.
+
+[19:56:33] MySQL Connection Successful!
+[19:56:33] Number of vehicle models: 0
+[19:56:55] [connection] 192.168.127.1:64107 requests connection cookie.
+[19:56:56] [connection] incoming connection: 192.168.127.1:64107 id: 0
+[19:56:56] [join] awsd has joined the server (0:192.168.127.1)
+[19:56:56] [Auction Started] Loaded 5 containers
+[19:57:29] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[19:58:29] filterscripts = ""  (string)
+[19:58:29] 
+[19:58:29] Server Plugins
+[19:58:29] --------------
+[19:58:29]  Loading plugin: streamer.dll
+[19:58:29] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[19:58:29]   Loaded.
+[19:58:29]  Loading plugin: mysql.dll
+[19:58:29]  >> plugin.mysql: R41-4 successfully loaded.
+[19:58:29]   Loaded.
+[19:58:29]  Loading plugin: sscanf.dll
+[19:58:29] 
+[19:58:29]  ===============================
+[19:58:29] 
+[19:58:29]       sscanf plugin loaded.     
+[19:58:29] 
+[19:58:29]          Version: 2.13.8
+[19:58:29] 
+[19:58:29]    (c) 2022 Alex "Y_Less" Cole  
+[19:58:29] 
+[19:58:29]  ===============================
+[19:58:29] 
+[19:58:29]   Loaded.
+[19:58:29]  Loaded 3 plugins.
+
+[19:58:29] 
+[19:58:29] Filterscripts
+[19:58:29] ---------------
+[19:58:29]   Loaded 0 filterscripts.
+
+[19:58:29] MySQL Connection Successful!
+[19:58:29] Number of vehicle models: 0
+[19:58:56] [connection] 192.168.127.1:50439 requests connection cookie.
+[19:58:57] [connection] incoming connection: 192.168.127.1:50439 id: 0
+[19:58:57] [join] awsd has joined the server (0:192.168.127.1)
+[19:58:57] [Auction Started] Loaded 5 containers
+[19:59:37] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:00:23] filterscripts = ""  (string)
+[20:00:23] 
+[20:00:23] Server Plugins
+[20:00:23] --------------
+[20:00:23]  Loading plugin: streamer.dll
+[20:00:23] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:00:23]   Loaded.
+[20:00:23]  Loading plugin: mysql.dll
+[20:00:23]  >> plugin.mysql: R41-4 successfully loaded.
+[20:00:23]   Loaded.
+[20:00:23]  Loading plugin: sscanf.dll
+[20:00:23] 
+[20:00:23]  ===============================
+[20:00:23] 
+[20:00:23]       sscanf plugin loaded.     
+[20:00:23] 
+[20:00:23]          Version: 2.13.8
+[20:00:23] 
+[20:00:23]    (c) 2022 Alex "Y_Less" Cole  
+[20:00:23] 
+[20:00:23]  ===============================
+[20:00:23] 
+[20:00:23]   Loaded.
+[20:00:23]  Loaded 3 plugins.
+
+[20:00:23] 
+[20:00:23] Filterscripts
+[20:00:23] ---------------
+[20:00:23]   Loaded 0 filterscripts.
+
+[20:00:23] MySQL Connection Successful!
+[20:00:23] Number of vehicle models: 0
+[20:00:49] [connection] 192.168.127.1:50331 requests connection cookie.
+[20:00:50] [connection] incoming connection: 192.168.127.1:50331 id: 0
+[20:00:51] [join] awsd has joined the server (0:192.168.127.1)
+[20:00:51] [Auction Started] Loaded 5 containers
+[20:01:26] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:02:15] filterscripts = ""  (string)
+[20:02:15] 
+[20:02:15] Server Plugins
+[20:02:15] --------------
+[20:02:15]  Loading plugin: streamer.dll
+[20:02:15] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:02:15]   Loaded.
+[20:02:15]  Loading plugin: mysql.dll
+[20:02:15]  >> plugin.mysql: R41-4 successfully loaded.
+[20:02:15]   Loaded.
+[20:02:15]  Loading plugin: sscanf.dll
+[20:02:15] 
+[20:02:15]  ===============================
+[20:02:15] 
+[20:02:15]       sscanf plugin loaded.     
+[20:02:15] 
+[20:02:15]          Version: 2.13.8
+[20:02:15] 
+[20:02:15]    (c) 2022 Alex "Y_Less" Cole  
+[20:02:15] 
+[20:02:15]  ===============================
+[20:02:15] 
+[20:02:15]   Loaded.
+[20:02:15]  Loaded 3 plugins.
+
+[20:02:15] 
+[20:02:15] Filterscripts
+[20:02:15] ---------------
+[20:02:15]   Loaded 0 filterscripts.
+
+[20:02:15] MySQL Connection Successful!
+[20:02:15] Number of vehicle models: 0
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:07:18] filterscripts = ""  (string)
+[20:07:18] 
+[20:07:18] Server Plugins
+[20:07:18] --------------
+[20:07:18]  Loading plugin: streamer.dll
+[20:07:18] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:07:18]   Loaded.
+[20:07:18]  Loading plugin: mysql.dll
+[20:07:18]  >> plugin.mysql: R41-4 successfully loaded.
+[20:07:18]   Loaded.
+[20:07:18]  Loading plugin: sscanf.dll
+[20:07:18] 
+[20:07:18]  ===============================
+[20:07:18] 
+[20:07:18]       sscanf plugin loaded.     
+[20:07:18] 
+[20:07:18]          Version: 2.13.8
+[20:07:18] 
+[20:07:18]    (c) 2022 Alex "Y_Less" Cole  
+[20:07:18] 
+[20:07:18]  ===============================
+[20:07:18] 
+[20:07:18]   Loaded.
+[20:07:18]  Loaded 3 plugins.
+
+[20:07:18] 
+[20:07:18] Filterscripts
+[20:07:18] ---------------
+[20:07:18]   Loaded 0 filterscripts.
+
+[20:07:18] MySQL Connection Successful!
+[20:07:18] Number of vehicle models: 0
+[20:07:20] [connection] 192.168.127.1:65000 requests connection cookie.
+[20:07:21] [connection] incoming connection: 192.168.127.1:65000 id: 0
+[20:07:21] [join] awsd has joined the server (0:192.168.127.1)
+[20:07:37] [Auction Started] Loaded 5 containers
+[20:08:22] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:09:32] filterscripts = ""  (string)
+[20:09:32] 
+[20:09:32] Server Plugins
+[20:09:32] --------------
+[20:09:32]  Loading plugin: streamer.dll
+[20:09:32] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:09:32]   Loaded.
+[20:09:32]  Loading plugin: mysql.dll
+[20:09:32]  >> plugin.mysql: R41-4 successfully loaded.
+[20:09:32]   Loaded.
+[20:09:32]  Loading plugin: sscanf.dll
+[20:09:32] 
+[20:09:32]  ===============================
+[20:09:32] 
+[20:09:32]       sscanf plugin loaded.     
+[20:09:32] 
+[20:09:32]          Version: 2.13.8
+[20:09:32] 
+[20:09:32]    (c) 2022 Alex "Y_Less" Cole  
+[20:09:32] 
+[20:09:32]  ===============================
+[20:09:32] 
+[20:09:32]   Loaded.
+[20:09:32]  Loaded 3 plugins.
+
+[20:09:32] 
+[20:09:32] Filterscripts
+[20:09:32] ---------------
+[20:09:32]   Loaded 0 filterscripts.
+
+[20:09:32] MySQL Connection Successful!
+[20:09:32] Number of vehicle models: 0
+[20:09:57] [connection] 192.168.127.1:51217 requests connection cookie.
+[20:09:58] [connection] incoming connection: 192.168.127.1:51217 id: 0
+[20:09:58] [join] awsd has joined the server (0:192.168.127.1)
+[20:10:04] [Auction Started] Loaded 5 containers
+[20:10:20] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:13:21] filterscripts = ""  (string)
+[20:13:21] 
+[20:13:21] Server Plugins
+[20:13:21] --------------
+[20:13:21]  Loading plugin: streamer.dll
+[20:13:21] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:13:21]   Loaded.
+[20:13:21]  Loading plugin: mysql.dll
+[20:13:21]  >> plugin.mysql: R41-4 successfully loaded.
+[20:13:21]   Loaded.
+[20:13:21]  Loading plugin: sscanf.dll
+[20:13:21] 
+[20:13:21]  ===============================
+[20:13:21] 
+[20:13:21]       sscanf plugin loaded.     
+[20:13:21] 
+[20:13:21]          Version: 2.13.8
+[20:13:21] 
+[20:13:21]    (c) 2022 Alex "Y_Less" Cole  
+[20:13:21] 
+[20:13:21]  ===============================
+[20:13:21] 
+[20:13:21]   Loaded.
+[20:13:21]  Loaded 3 plugins.
+
+[20:13:21] 
+[20:13:21] Filterscripts
+[20:13:21] ---------------
+[20:13:21]   Loaded 0 filterscripts.
+
+[20:13:21] MySQL Connection Successful!
+[20:13:21] Number of vehicle models: 0
+[20:13:46] [connection] 192.168.127.1:59557 requests connection cookie.
+[20:13:47] [connection] incoming connection: 192.168.127.1:59557 id: 0
+[20:13:47] [join] awsd has joined the server (0:192.168.127.1)
+[20:13:58] [Auction Started] Loaded 5 containers
+[20:15:00] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:16:16] filterscripts = ""  (string)
+[20:16:16] 
+[20:16:16] Server Plugins
+[20:16:16] --------------
+[20:16:16]  Loading plugin: streamer.dll
+[20:16:16] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:16:16]   Loaded.
+[20:16:16]  Loading plugin: mysql.dll
+[20:16:16]  >> plugin.mysql: R41-4 successfully loaded.
+[20:16:16]   Loaded.
+[20:16:16]  Loading plugin: sscanf.dll
+[20:16:16] 
+[20:16:16]  ===============================
+[20:16:16] 
+[20:16:16]       sscanf plugin loaded.     
+[20:16:16] 
+[20:16:16]          Version: 2.13.8
+[20:16:16] 
+[20:16:16]    (c) 2022 Alex "Y_Less" Cole  
+[20:16:16] 
+[20:16:16]  ===============================
+[20:16:16] 
+[20:16:16]   Loaded.
+[20:16:16]  Loaded 3 plugins.
+
+[20:16:16] 
+[20:16:16] Filterscripts
+[20:16:16] ---------------
+[20:16:16]   Loaded 0 filterscripts.
+
+[20:16:16] MySQL Connection Successful!
+[20:16:16] Number of vehicle models: 0
+[20:16:38] [connection] 192.168.127.1:61286 requests connection cookie.
+[20:16:39] [connection] incoming connection: 192.168.127.1:61286 id: 0
+[20:16:39] [join] awsd has joined the server (0:192.168.127.1)
+[20:16:53] [Auction Started] Loaded 5 containers
+[20:17:35] [part] awsd has left the server (0:1)
+
+----------
+Loaded log file: "server_log.txt".
+----------
+
+SA-MP Dedicated Server
+----------------------
+v0.3.7-R2, (C)2005-2015 SA-MP Team
+
+[20:28:40] filterscripts = ""  (string)
+[20:28:40] 
+[20:28:40] Server Plugins
+[20:28:40] --------------
+[20:28:40]  Loading plugin: streamer.dll
+[20:28:40] 
+
+*** Streamer Plugin v2.9.6 by Incognito loaded ***
+
+[20:28:40]   Loaded.
+[20:28:40]  Loading plugin: mysql.dll
+[20:28:40]  >> plugin.mysql: R41-4 successfully loaded.
+[20:28:40]   Loaded.
+[20:28:40]  Loading plugin: sscanf.dll
+[20:28:40] 
+[20:28:40]  ===============================
+[20:28:40] 
+[20:28:40]       sscanf plugin loaded.     
+[20:28:40] 
+[20:28:40]          Version: 2.13.8
+[20:28:40] 
+[20:28:40]    (c) 2022 Alex "Y_Less" Cole  
+[20:28:40] 
+[20:28:40]  ===============================
+[20:28:40] 
+[20:28:40]   Loaded.
+[20:28:40]  Loaded 3 plugins.
+
+[20:28:40] 
+[20:28:40] Filterscripts
+[20:28:40] ---------------
+[20:28:40]   Loaded 0 filterscripts.
+
+[20:28:40] MySQL Connection Successful!
+[20:28:40] Number of vehicle models: 0

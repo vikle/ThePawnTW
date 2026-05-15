@@ -1,0 +1,57 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "build-normal",
+			"type": "shell",
+			"command": "${workspaceFolder}/pawno/pawncc.exe",
+			"args": [
+				"${file}",
+				"-Dgamemodes",
+				"-;+",
+				"-(+",
+				"-d3"
+			],
+			"options": {
+				"shell": {
+					"executable": "cmd.exe",
+					"args": ["/c"]
+				}
+			},
+			"group": "build",
+			"presentation": {
+				"reveal": "always",
+				"panel": "dedicated"
+			},
+			"problemMatcher": "$pawncc"
+		},
+		{
+			"label": "run-server",
+			"type": "shell",
+			"command": "${workspaceFolder}/samp-server.exe",
+			"args": [],
+			"options": {
+				"shell": {
+					"executable": "cmd.exe",
+					"args": ["/c"]
+				}
+			},
+			"isBackground": true,
+			"presentation": {
+				"reveal": "always",
+				"panel": "dedicated",
+				"focus": true
+			},
+			"problemMatcher": []
+		},
+		{
+			"label": "Build & Run Server",
+			"dependsOn": ["build-normal", "run-server"],
+			"dependsOrder": "sequence",
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			}
+		}
+	]
+}
